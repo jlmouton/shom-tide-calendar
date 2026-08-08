@@ -24,35 +24,25 @@ async def list_harbors(request: Request):
     if "harbors_list" in cache:
         return cache["harbors_list"]
         
-    url = "https://services.data.shom.fr/spm/listHarbors"
-    
-    async with httpx.AsyncClient() as client:
-        try:
-            response = await client.get(url, timeout=10.0)
-            response.raise_for_status()
-        except httpx.HTTPError:
-            raise HTTPException(status_code=502, detail="Failed to fetch harbors list from SHOM")
-            
+    import json
     try:
-        root = ET.fromstring(response.text)
-    except ET.ParseError:
-        raise HTTPException(status_code=502, detail="Failed to parse harbors XML")
+        with open("harbors_geo.json", "r", encoding="utf-8") as f:
+            geo_data = json.load(f)
+    except FileNotFoundError:
+        raise HTTPException(status_code=500, detail="harbors_geo.json not found")
+    except json.JSONDecodeError:
+        raise HTTPException(status_code=500, detail="Failed to parse harbors_geo.json")
         
     harbors = []
     base_url = str(request.base_url).rstrip('/')
     
-    for harbor in root.findall('harbor'):
-        cst = harbor.get('cst')
-        name = harbor.get('name')
-        country = harbor.get('country')
+    for h in geo_data:
+        cst = h.get("id")
         if cst:
-            harbors.append({
-                "id": cst,
-                "name": name,
-                "country": country,
-                "webcal_url": f"webcal://{request.url.netloc}/tides/{cst}.ics",
-                "ics_url": f"{base_url}/tides/{cst}.ics"
-            })
+            harbor_entry = h.copy()
+            harbor_entry["webcal_url"] = f"webcal://{request.url.netloc}/tides/{cst}.ics"
+            harbor_entry["ics_url"] = f"{base_url}/tides/{cst}.ics"
+            harbors.append(harbor_entry)
             
     cache["harbors_list"] = harbors
     return harbors
@@ -127,10 +117,12 @@ async def get_tides_ics(harbor_id: str):
     for table in tables:
         # Extract Date
         th = table.select_one('thead > tr > th')
-        if not th:
-            continue
+        if th:
+            date_str = th.get_text(strip=True)
+        else:
+            # For the current day, the thead is commented out
+            date_str = str(table)
             
-        date_str = th.get_text(strip=True)
         # Match a date format like DD/MM/YYYY or MM/DD/YYYY
         date_match = re.search(r"(\d{2}/\d{2}/\d{4})", date_str)
         if not date_match:

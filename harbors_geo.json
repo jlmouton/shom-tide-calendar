@@ -1,0 +1,3075 @@
+[
+  {
+    "id": "ABER_BENOIT_MEAN_RENEAT",
+    "name": "L'Aber Benoît",
+    "country": "France",
+    "lat": 48.5915,
+    "lon": -4.633333
+  },
+  {
+    "id": "ABER_WRAC_H",
+    "name": "L'Aber Wrac'h",
+    "country": "France",
+    "lat": 48.598333,
+    "lon": -4.561667
+  },
+  {
+    "id": "ABIDJAN-VRIDI",
+    "name": "Abidjan",
+    "country": "Côte d''Ivoire",
+    "lat": 5.254917,
+    "lon": -4.007417
+  },
+  {
+    "id": "AGADIR",
+    "name": "Agadir",
+    "country": "Maroc",
+    "lat": 30.423333,
+    "lon": -9.641667
+  },
+  {
+    "id": "AHE_TENUKUPARA",
+    "name": "Ahe",
+    "country": "France (Archipel des Tuamotu)",
+    "lat": -14.538,
+    "lon": -146.357167
+  },
+  {
+    "id": "AIGUILLON_SUR_MER",
+    "name": "L'Aiguillon-sur-Mer",
+    "country": "France",
+    "lat": 46.335,
+    "lon": -1.316389
+  },
+  {
+    "id": "AJACCIO",
+    "name": "Ajaccio",
+    "country": "France",
+    "lat": 41.922703,
+    "lon": 8.762839
+  },
+  {
+    "id": "ALDERNEY_BRAYE",
+    "name": "Alderney (Braye)",
+    "country": "Îles Anglo-Normandes",
+    "lat": 49.726667,
+    "lon": -2.2
+  },
+  {
+    "id": "ALPHA-BAIE_DE_SEINE",
+    "name": "Alpha-Baie de Seine",
+    "country": "France",
+    "lat": 49.859731,
+    "lon": -0.388656
+  },
+  {
+    "id": "ANSE_LONGUE_NAMAOURA",
+    "name": "Anse Longue Namaoura",
+    "country": "France (Grande Terre)",
+    "lat": -22.14,
+    "lon": 166.218333
+  },
+  {
+    "id": "ANTIFER",
+    "name": "Le Havre-Antifer (Terminal pétrolier)",
+    "country": "France",
+    "lat": 49.65,
+    "lon": 0.15
+  },
+  {
+    "id": "ANTSIRANANA",
+    "name": "Antsiranana",
+    "country": "Madagascar",
+    "lat": -12.266667,
+    "lon": 49.288833
+  },
+  {
+    "id": "ARCACHON_EYRAC",
+    "name": "Arcachon",
+    "country": "France",
+    "lat": 44.664333,
+    "lon": -1.163667
+  },
+  {
+    "id": "ARRADON",
+    "name": "Arradon",
+    "country": "France",
+    "lat": 47.615,
+    "lon": -2.83
+  },
+  {
+    "id": "ARROMANCHES-LES-BAINS",
+    "name": "Arromanches-les-Bains",
+    "country": "France",
+    "lat": 49.3555,
+    "lon": -0.62
+  },
+  {
+    "id": "ARUTUA",
+    "name": "Arutua",
+    "country": "France (Archipel des Tuamotu)",
+    "lat": -15.366667,
+    "lon": -146.616667
+  },
+  {
+    "id": "AUDIERNE",
+    "name": "Audierne (Quai Pelletan)",
+    "country": "France",
+    "lat": 48.02155,
+    "lon": -4.537583
+  },
+  {
+    "id": "AURAY_SAINT-GOUSTAN",
+    "name": "Auray (St-Goustan)",
+    "country": "France",
+    "lat": 47.663383,
+    "lon": -2.978117
+  },
+  {
+    "id": "AVATORU_LAGON",
+    "name": "Avatoru lagon",
+    "country": "France (Archipel des Tuamotu)",
+    "lat": -14.95,
+    "lon": -147.7
+  },
+  {
+    "id": "BAIE_DE_BANARE_POUM",
+    "name": "Baie de Banaré (Poum)",
+    "country": "France (Grande Terre)",
+    "lat": -20.226756,
+    "lon": 164.035272
+  },
+  {
+    "id": "BAIE_DE_CHASSELOUP",
+    "name": "Baie Chasseloup",
+    "country": "France (Grande Terre)",
+    "lat": -20.966333,
+    "lon": 164.66
+  },
+  {
+    "id": "BAIE_DE_GADJI",
+    "name": "Baie de Gadji",
+    "country": "France (Grande Terre)",
+    "lat": -22.174119,
+    "lon": 166.388775
+  },
+  {
+    "id": "BAIE_DE_GOMEN",
+    "name": "Baie de Gomen",
+    "country": "France (Grande Terre)",
+    "lat": -20.756667,
+    "lon": 164.401667
+  },
+  {
+    "id": "BAIE_DU_PRONY",
+    "name": "Baie du Prony",
+    "country": "France (Grande Terre)",
+    "lat": -22.313667,
+    "lon": 166.835667
+  },
+  {
+    "id": "BAIE_DU_STIFF",
+    "name": "Baie du Stiff (Île d'Ouessant)",
+    "country": "France",
+    "lat": 48.468018,
+    "lon": -5.054047
+  },
+  {
+    "id": "BAIE_HOPEFUL",
+    "name": "Baie Hopeful",
+    "country": "France (Îles Kerguelen)",
+    "lat": -49.08,
+    "lon": 69.61
+  },
+  {
+    "id": "BAIE_LAROSE",
+    "name": "Baie Larose",
+    "country": "France (Îles Kerguelen)",
+    "lat": -49.585833,
+    "lon": 69.296833
+  },
+  {
+    "id": "BAIE_NORVEGIENNE",
+    "name": "Baie Norvégienne",
+    "country": "France (Îles Kerguelen)",
+    "lat": -49.361667,
+    "lon": 70.351667
+  },
+  {
+    "id": "BAIE_OISEAU",
+    "name": "Baie Oiseau",
+    "country": "France (Îles Kerguelen)",
+    "lat": -48.678333,
+    "lon": 69.027333
+  },
+  {
+    "id": "BALISE_A",
+    "name": "PK 364,775 : Balise A",
+    "country": "France",
+    "lat": 49.433333,
+    "lon": 0.121667
+  },
+  {
+    "id": "BANC_DE_LA_ZELEE",
+    "name": "Banc de la Zélée",
+    "country": "France (Îles Éparses)",
+    "lat": -12.340767,
+    "lon": 46.311317
+  },
+  {
+    "id": "BANYULS",
+    "name": "Banyuls-sur-Mer",
+    "country": "France",
+    "lat": 42.481667,
+    "lon": 3.138167
+  },
+  {
+    "id": "BARFLEUR",
+    "name": "Barfleur",
+    "country": "France",
+    "lat": 49.666667,
+    "lon": -1.25
+  },
+  {
+    "id": "BASE_DUMONT_D_URVILLE",
+    "name": "Base Dumont d'Urville",
+    "country": "France (Terre Adélie)",
+    "lat": -66.666667,
+    "lon": 140
+  },
+  {
+    "id": "BASSAS_DA_INDIA",
+    "name": "Bassas da India",
+    "country": "France (Îles Éparses)",
+    "lat": -21.47175,
+    "lon": 39.746033
+  },
+  {
+    "id": "BASSE_TERRE",
+    "name": "Basse-Terre",
+    "country": "France (Guadeloupe)",
+    "lat": 15.9955,
+    "lon": -61.733
+  },
+  {
+    "id": "BASTIA",
+    "name": "Bastia",
+    "country": "France",
+    "lat": 42.7,
+    "lon": 9.455
+  },
+  {
+    "id": "BENODET",
+    "name": "Bénodet",
+    "country": "France",
+    "lat": 47.881,
+    "lon": -4.115833
+  },
+  {
+    "id": "BEYROUTH",
+    "name": "Beyrouth",
+    "country": "Liban",
+    "lat": 33.908333,
+    "lon": 35.546667
+  },
+  {
+    "id": "BINIC",
+    "name": "Binic",
+    "country": "France",
+    "lat": 48.6,
+    "lon": -2.816667
+  },
+  {
+    "id": "BISCARROSSE",
+    "name": "Biscarrosse",
+    "country": "France",
+    "lat": 44.46755,
+    "lon": -1.27075
+  },
+  {
+    "id": "BOLAMA",
+    "name": "Bolama",
+    "country": "Guinée-Bissau",
+    "lat": 11.583333,
+    "lon": -15.483333
+  },
+  {
+    "id": "BONIFACIO",
+    "name": "Bonifacio",
+    "country": "France",
+    "lat": 41.389297,
+    "lon": 9.163889
+  },
+  {
+    "id": "BORDEAUX",
+    "name": "Bordeaux",
+    "country": "France",
+    "lat": 44.859982,
+    "lon": -0.552805
+  },
+  {
+    "id": "BOUCAU-BAYONNE",
+    "name": "Boucau-Bayonne",
+    "country": "France",
+    "lat": 43.527222,
+    "lon": -1.514722
+  },
+  {
+    "id": "BOUEE_FORT-MAHON",
+    "name": "Berck Plage - Fort Mahon",
+    "country": "France",
+    "lat": 50.341667,
+    "lon": 1.515833
+  },
+  {
+    "id": "BOUEE_FROMENTINE",
+    "name": "Bouée Fromentine",
+    "country": "France",
+    "lat": 46.8847,
+    "lon": -2.193167
+  },
+  {
+    "id": "BOUEE_LE_GOELAND",
+    "name": "Bouée Le Goéland",
+    "country": "France",
+    "lat": 47,
+    "lon": -2.1
+  },
+  {
+    "id": "BOUJDOUR",
+    "name": "Boujdour",
+    "country": "Maroc",
+    "lat": 26.116667,
+    "lon": -14.5
+  },
+  {
+    "id": "BOULOGNE-SUR-MER",
+    "name": "Boulogne-sur-Mer",
+    "country": "France",
+    "lat": 50.72745,
+    "lon": 1.5777
+  },
+  {
+    "id": "BOURAIL",
+    "name": "Bourail",
+    "country": "France (Grande Terre)",
+    "lat": -21.623833,
+    "lon": 165.458667
+  },
+  {
+    "id": "BREHAT_MEN_JOLIGUET",
+    "name": "Île de Bréhat",
+    "country": "France",
+    "lat": 48.835167,
+    "lon": -3.003333
+  },
+  {
+    "id": "BREHEC",
+    "name": "Brehec",
+    "country": "France",
+    "lat": 48.7265,
+    "lon": -2.945833
+  },
+  {
+    "id": "BREST",
+    "name": "Brest",
+    "country": "France",
+    "lat": 48.3825,
+    "lon": -4.494722
+  },
+  {
+    "id": "BREST_MOULIN-BLANC",
+    "name": "Moulin Blanc",
+    "country": "France",
+    "lat": 48.395,
+    "lon": -4.43
+  },
+  {
+    "id": "BRIGNOGAN",
+    "name": "Brignogan-Plage",
+    "country": "France",
+    "lat": 48.6785,
+    "lon": -4.3175
+  },
+  {
+    "id": "BUBAQUE",
+    "name": "Bubaque",
+    "country": "Guinée Bissau",
+    "lat": 11.333333,
+    "lon": -15.866667
+  },
+  {
+    "id": "CALAIS",
+    "name": "Calais",
+    "country": "France",
+    "lat": 50.969333,
+    "lon": 1.8675
+  },
+  {
+    "id": "CALVI",
+    "name": "Calvi",
+    "country": "France",
+    "lat": 42.566667,
+    "lon": 8.763333
+  },
+  {
+    "id": "CAMARET-SUR-MER",
+    "name": "Camaret-sur-Mer",
+    "country": "France",
+    "lat": 48.278333,
+    "lon": -4.59
+  },
+  {
+    "id": "CANCALE",
+    "name": "Cancale",
+    "country": "France",
+    "lat": 48.68,
+    "lon": -1.826667
+  },
+  {
+    "id": "CAPBRETON",
+    "name": "Capbreton",
+    "country": "France",
+    "lat": 43.653667,
+    "lon": -1.437167
+  },
+  {
+    "id": "CAP_CHEVALIER_MARTINIQUE",
+    "name": "Cap Chevalier",
+    "country": "France (Martinique)",
+    "lat": 14.433333,
+    "lon": -60.833333
+  },
+  {
+    "id": "CAP_FERRET",
+    "name": "Cap Ferret",
+    "country": "France",
+    "lat": 44.629167,
+    "lon": -1.241667
+  },
+  {
+    "id": "CARTERET",
+    "name": "Carteret",
+    "country": "France",
+    "lat": 49.372833,
+    "lon": -1.787
+  },
+  {
+    "id": "CASABLANCA",
+    "name": "Casablanca",
+    "country": "Maroc",
+    "lat": 33.606667,
+    "lon": -7.61
+  },
+  {
+    "id": "CAYEUX-SUR-MER",
+    "name": "Cayeux-sur-Mer",
+    "country": "France",
+    "lat": 50.183333,
+    "lon": 1.483333
+  },
+  {
+    "id": "CENTURI",
+    "name": "Centuri",
+    "country": "France",
+    "lat": 42.966,
+    "lon": 9.350167
+  },
+  {
+    "id": "CEUTA",
+    "name": "Ceuta",
+    "country": "Espagne",
+    "lat": 35.883333,
+    "lon": -5.266667
+  },
+  {
+    "id": "CHEPENEHE",
+    "name": "Chépénéhé",
+    "country": "France (Île Lifou)",
+    "lat": -20.781667,
+    "lon": 167.138333
+  },
+  {
+    "id": "CHERBOURG",
+    "name": "Cherbourg",
+    "country": "France",
+    "lat": 49.651167,
+    "lon": -1.6355
+  },
+  {
+    "id": "CLIPPERTON",
+    "name": "Clipperton",
+    "country": "France",
+    "lat": 10.288167,
+    "lon": -109.204
+  },
+  {
+    "id": "CONAKRY",
+    "name": "Conakry",
+    "country": "Guinée",
+    "lat": 9.516667,
+    "lon": -13.716667
+  },
+  {
+    "id": "CONCARNEAU",
+    "name": "Concarneau",
+    "country": "France",
+    "lat": 47.873333,
+    "lon": -3.906667
+  },
+  {
+    "id": "CORDOUAN",
+    "name": "Cordouan",
+    "country": "France",
+    "lat": 45.583333,
+    "lon": -1.166667
+  },
+  {
+    "id": "COTONOU",
+    "name": "Cotonou",
+    "country": "Bénin",
+    "lat": 6.35,
+    "lon": 2.433333
+  },
+  {
+    "id": "COURSEULLES_LARGE",
+    "name": "Courseulles-sur-Mer (Large)",
+    "country": "France",
+    "lat": 49.4,
+    "lon": -0.466667
+  },
+  {
+    "id": "DAHOUET",
+    "name": "Dahouet",
+    "country": "France",
+    "lat": 48.579167,
+    "lon": -2.569333
+  },
+  {
+    "id": "DAKAR",
+    "name": "Dakar",
+    "country": "Sénégal",
+    "lat": 14.6805,
+    "lon": -17.4305
+  },
+  {
+    "id": "DAKHLA",
+    "name": "Dakhla",
+    "country": "Maroc",
+    "lat": 23.6615,
+    "lon": -15.941
+  },
+  {
+    "id": "DEAUVILLE",
+    "name": "Trouville-Deauville",
+    "country": "France",
+    "lat": 49.366667,
+    "lon": 0.083333
+  },
+  {
+    "id": "DEGRAD_DES_CANNES",
+    "name": "Dégrad des Cannes",
+    "country": "France (Guyane)",
+    "lat": 4.854,
+    "lon": -52.2805
+  },
+  {
+    "id": "DESHAIES",
+    "name": "Deshaies",
+    "country": "France (Guadeloupe)",
+    "lat": 16.305,
+    "lon": -61.8
+  },
+  {
+    "id": "DIELETTE",
+    "name": "Diélette",
+    "country": "France",
+    "lat": 49.55445,
+    "lon": -1.863883
+  },
+  {
+    "id": "DIEPPE",
+    "name": "Dieppe",
+    "country": "France",
+    "lat": 49.93,
+    "lon": 1.085
+  },
+  {
+    "id": "DIVES-SUR-MER",
+    "name": "Dives-sur-Mer",
+    "country": "France",
+    "lat": 49.3,
+    "lon": -0.1
+  },
+  {
+    "id": "DJIBOUTI",
+    "name": "Djibouti",
+    "country": "République de Djibouti",
+    "lat": 11.608333,
+    "lon": 43.139444
+  },
+  {
+    "id": "DJOGUE",
+    "name": "Rivière Casamance (Djogué)",
+    "country": "Sénégal",
+    "lat": 12.566667,
+    "lon": -16.733333
+  },
+  {
+    "id": "DOUALA",
+    "name": "Douala",
+    "country": "Cameroun",
+    "lat": 4.05,
+    "lon": 9.666667
+  },
+  {
+    "id": "DOUARNENEZ",
+    "name": "Douarnenez",
+    "country": "France",
+    "lat": 48.1,
+    "lon": -4.316667
+  },
+  {
+    "id": "DOUEOULOU",
+    "name": "Douéoulou",
+    "country": "France (Île Lifou)",
+    "lat": -20.925,
+    "lon": 167.083333
+  },
+  {
+    "id": "DUNKERQUE",
+    "name": "Dunkerque",
+    "country": "France",
+    "lat": 51.05,
+    "lon": 2.366667
+  },
+  {
+    "id": "DUNKERQUE_OUEST",
+    "name": "Dunkerque Ouest",
+    "country": "France",
+    "lat": 51.0225,
+    "lon": 2.180833
+  },
+  {
+    "id": "DZAOUDZI",
+    "name": "Dzaoudzi",
+    "country": "France (Mayotte)",
+    "lat": -12.781981,
+    "lon": 45.25815
+  },
+  {
+    "id": "EIAO_VAITUHA",
+    "name": "Île Eiao",
+    "country": "France (Îles Marquises)",
+    "lat": -7.983333,
+    "lon": -140.708333
+  },
+  {
+    "id": "EL_MHIREZ",
+    "name": "El Mhirez",
+    "country": "Maroc",
+    "lat": 22.1895,
+    "lon": -16.759833
+  },
+  {
+    "id": "ENTREE_BAIE_DE_SOMME",
+    "name": "Bouée entrée Baie de Somme (AT-SO)",
+    "country": "France",
+    "lat": 50.235231,
+    "lon": 1.472297
+  },
+  {
+    "id": "ENTREE_RIVIERE_ETEL",
+    "name": "Entrée rivière d'Étel",
+    "country": "France",
+    "lat": 47.644167,
+    "lon": -3.211667
+  },
+  {
+    "id": "ERQUY_PORT",
+    "name": "Erquy",
+    "country": "France",
+    "lat": 48.639217,
+    "lon": -2.490183
+  },
+  {
+    "id": "ESSAOUIRA",
+    "name": "Essaouira (Mogador)",
+    "country": "Maroc",
+    "lat": 31.505667,
+    "lon": -9.775
+  },
+  {
+    "id": "ETEL",
+    "name": "Port d'Étel",
+    "country": "France",
+    "lat": 47.656667,
+    "lon": -3.206667
+  },
+  {
+    "id": "ETRETAT",
+    "name": "Étretat",
+    "country": "France",
+    "lat": 49.713333,
+    "lon": 0.198333
+  },
+  {
+    "id": "FAKARAVA_ROTOAVA",
+    "name": "Rotoava",
+    "country": "France (Archipel des Tuamotu)",
+    "lat": -16.055833,
+    "lon": -145.62
+  },
+  {
+    "id": "FAKARAVA_TETAMANU",
+    "name": "Tetamanu",
+    "country": "France (Archipel des Tuamotu)",
+    "lat": -16.5,
+    "lon": -145.466667
+  },
+  {
+    "id": "FANGATAUFA_FREGATE",
+    "name": "Fangataufa (Frégate)",
+    "country": "France (Archipel des Tuamotu)",
+    "lat": -22.228333,
+    "lon": -138.713333
+  },
+  {
+    "id": "FANGATAUFA_LARGE",
+    "name": "Fangataufa (large)",
+    "country": "France (Archipel des Tuamotu)",
+    "lat": -22.2,
+    "lon": -138.766667
+  },
+  {
+    "id": "FARATEA_TARAVAO",
+    "name": "Faratea Taravao",
+    "country": "France (Archipel de la Société)",
+    "lat": -17.722167,
+    "lon": -149.302833
+  },
+  {
+    "id": "FECAMP",
+    "name": "Fécamp",
+    "country": "France",
+    "lat": 49.76235,
+    "lon": 0.36705
+  },
+  {
+    "id": "FORT-BOYARD",
+    "name": "Fort Boyard",
+    "country": "France",
+    "lat": 46,
+    "lon": -1.211667
+  },
+  {
+    "id": "FORT-DE-FRANCE",
+    "name": "Fort-de-France",
+    "country": "France (Martinique)",
+    "lat": 14.601439,
+    "lon": -61.063294
+  },
+  {
+    "id": "FORT-ESPAGNOL",
+    "name": "Fort Espagnol",
+    "country": "France",
+    "lat": 47.612333,
+    "lon": -2.953167
+  },
+  {
+    "id": "FOS_SUR_MER",
+    "name": "Fos-sur-Mer",
+    "country": "France",
+    "lat": 43.416833,
+    "lon": 4.888833
+  },
+  {
+    "id": "FOUE",
+    "name": "Foué",
+    "country": "France (Grande Terre)",
+    "lat": -21.092833,
+    "lon": 164.801
+  },
+  {
+    "id": "FROMENTINE_EMBARCADERE",
+    "name": "Fromentine (embarcadère)",
+    "country": "France",
+    "lat": 46.893333,
+    "lon": -2.14
+  },
+  {
+    "id": "GEYSER",
+    "name": "Récif du Geyser",
+    "country": "France (Îles Éparses)",
+    "lat": -12.350833,
+    "lon": 46.453333
+  },
+  {
+    "id": "GLENAN_PENFRET",
+    "name": "Penfret (Îles de Glénan)",
+    "country": "France",
+    "lat": 47.722167,
+    "lon": -3.955
+  },
+  {
+    "id": "GORO",
+    "name": "Goro",
+    "country": "France (Grande Terre)",
+    "lat": -22.307333,
+    "lon": 167.010167
+  },
+  {
+    "id": "GOURY",
+    "name": "Goury",
+    "country": "France",
+    "lat": 49.714167,
+    "lon": -1.948667
+  },
+  {
+    "id": "GRANDCAMP",
+    "name": "Grandcamp (Entrée chenal de Carentan)",
+    "country": "France",
+    "lat": 49.420179,
+    "lon": -1.086623
+  },
+  {
+    "id": "GRANVILLE_LE_COCALEU",
+    "name": "Granville",
+    "country": "France",
+    "lat": 48.834167,
+    "lon": -1.644333
+  },
+  {
+    "id": "GRAVELINES",
+    "name": "Gravelines",
+    "country": "France",
+    "lat": 51.016667,
+    "lon": 2.1
+  },
+  {
+    "id": "GUSTAVIA",
+    "name": "Gustavia",
+    "country": "France",
+    "lat": 17.90235,
+    "lon": -62.853533
+  },
+  {
+    "id": "HAKAHAU",
+    "name": "Hakahau",
+    "country": "France (Îles Marquises)",
+    "lat": -9.3575,
+    "lon": -140.046667
+  },
+  {
+    "id": "HAO_PASSE_KAKI",
+    "name": "Hao (Passe Kaki)",
+    "country": "France (Archipel des Tuamotu)",
+    "lat": -18.0725,
+    "lon": -141
+  },
+  {
+    "id": "HELLVILLE",
+    "name": "Hellville",
+    "country": "Madagascar",
+    "lat": -13.4,
+    "lon": 48.3
+  },
+  {
+    "id": "HENDAYE",
+    "name": "Hendaye",
+    "country": "France",
+    "lat": 43.379333,
+    "lon": -1.784667
+  },
+  {
+    "id": "HERQUEVILLE",
+    "name": "Herqueville",
+    "country": "France",
+    "lat": 49.658333,
+    "lon": -1.889167
+  },
+  {
+    "id": "HIENGHENE",
+    "name": "Hienghène",
+    "country": "France (Grande Terre)",
+    "lat": -20.689917,
+    "lon": 164.945
+  },
+  {
+    "id": "HOEDIC",
+    "name": "Hoëdic",
+    "country": "France",
+    "lat": 47.3445,
+    "lon": -2.874167
+  },
+  {
+    "id": "HONFLEUR",
+    "name": "PK 355,850 : Honfleur",
+    "country": "France",
+    "lat": 49.416667,
+    "lon": 0.233333
+  },
+  {
+    "id": "HOUAT",
+    "name": "Houat",
+    "country": "France",
+    "lat": 47.404,
+    "lon": -2.949667
+  },
+  {
+    "id": "ILES_CHAUSEY",
+    "name": "Grande-Île (Îles Chausey)",
+    "country": "France",
+    "lat": 48.866667,
+    "lon": -1.816667
+  },
+  {
+    "id": "ILES_DU_SALUT",
+    "name": "Îles du Salut",
+    "country": "France (Guyane)",
+    "lat": 5.2855,
+    "lon": -52.587333
+  },
+  {
+    "id": "ILES_GLORIEUSES",
+    "name": "Îles Glorieuses",
+    "country": "France (Îles Éparses)",
+    "lat": -11.566667,
+    "lon": 47.311667
+  },
+  {
+    "id": "ILES_SAINT-MARCOUF",
+    "name": "Îles Saint-Marcouf",
+    "country": "France",
+    "lat": 49.5,
+    "lon": -1.133333
+  },
+  {
+    "id": "ILET_LA_MERE",
+    "name": "Îlet la Mère",
+    "country": "France (Guyane)",
+    "lat": 4.892667,
+    "lon": -52.19
+  },
+  {
+    "id": "ILE_AMEDEE",
+    "name": "Île Amédée",
+    "country": "France (Grande Terre)",
+    "lat": -22.477,
+    "lon": 166.466167
+  },
+  {
+    "id": "ILE_AUX_MOINES_ER_GORED",
+    "name": "Île aux Moines",
+    "country": "France",
+    "lat": 47.585,
+    "lon": -2.857833
+  },
+  {
+    "id": "ILE_CROZET",
+    "name": "Ile Crozet",
+    "country": "France (TAAF)",
+    "lat": -46.416667,
+    "lon": 51.833333
+  },
+  {
+    "id": "ILE_DE_SEIN_NORD",
+    "name": "Île de Sein",
+    "country": "France",
+    "lat": 48.040167,
+    "lon": -4.8475
+  },
+  {
+    "id": "ILE_D_AIX",
+    "name": "Île d'Aix",
+    "country": "France",
+    "lat": 46.008333,
+    "lon": -1.173333
+  },
+  {
+    "id": "ILE_EUROPA",
+    "name": "Île Europa",
+    "country": "France (Îles Éparses)",
+    "lat": -22.316833,
+    "lon": 40.333333
+  },
+  {
+    "id": "ILE_JUAN_DE_NOVA",
+    "name": "Île Juan de Nova",
+    "country": "France (Îles Éparses)",
+    "lat": -17.0375,
+    "lon": 42.736833
+  },
+  {
+    "id": "ILE_KOMAYTOU_LARGE",
+    "name": "Île Komaytou",
+    "country": "République de Djibouti",
+    "lat": 12.45,
+    "lon": 43.45
+  },
+  {
+    "id": "ILE_LONGUE_CHESTERFIELD",
+    "name": "Île Longue",
+    "country": "France (Îles Chesterfield)",
+    "lat": -19.868333,
+    "lon": 158.311667
+  },
+  {
+    "id": "ILE_MIQUELON",
+    "name": "Île Miquelon",
+    "country": "France (Saint-Pierre-et-Miquelon)",
+    "lat": 47.103833,
+    "lon": -56.373833
+  },
+  {
+    "id": "ILE_ROUSSE",
+    "name": "Île-Rousse",
+    "country": "France",
+    "lat": 42.6395,
+    "lon": 8.936333
+  },
+  {
+    "id": "ILE_SAINT-PAUL",
+    "name": "Saint-Paul",
+    "country": "France (Île Saint-Paul)",
+    "lat": -38.716667,
+    "lon": 77.533333
+  },
+  {
+    "id": "ILE_SAINT-PIERRE",
+    "name": "Saint-Pierre",
+    "country": "France (Saint-Pierre-et-Miquelon)",
+    "lat": 46.7855,
+    "lon": -56.1675
+  },
+  {
+    "id": "ILOT_MATO",
+    "name": "Îlot Mato",
+    "country": "France (Grande Terre)",
+    "lat": -22.552,
+    "lon": 166.786667
+  },
+  {
+    "id": "JORF_LASFAR",
+    "name": "Jorf Lasfar",
+    "country": "Maroc",
+    "lat": 33.133333,
+    "lon": -8.633333
+  },
+  {
+    "id": "KAMSAR",
+    "name": "Kamsar",
+    "country": "Guinée",
+    "lat": 10.651667,
+    "lon": -14.617833
+  },
+  {
+    "id": "KOUAKOUE",
+    "name": "Baie de Kouakoué",
+    "country": "France (Grande Terre)",
+    "lat": -21.932833,
+    "lon": 166.669167
+  },
+  {
+    "id": "KOUMAC",
+    "name": "Koumac",
+    "country": "France (Grande Terre)",
+    "lat": -20.574333,
+    "lon": 164.275333
+  },
+  {
+    "id": "KOUROU",
+    "name": "Kourou",
+    "country": "France (Guyane)",
+    "lat": 5.156667,
+    "lon": -52.626383
+  },
+  {
+    "id": "KSAR_ES_SRHIR",
+    "name": "Ksar es Sghir",
+    "country": "Maroc",
+    "lat": 35.841983,
+    "lon": -5.570483
+  },
+  {
+    "id": "KUTO",
+    "name": "Baie de Kuto",
+    "country": "France (Île des Pins)",
+    "lat": -22.660333,
+    "lon": 167.437167
+  },
+  {
+    "id": "LAAYOUNE",
+    "name": "Laayoune",
+    "country": "Maroc",
+    "lat": 27.1,
+    "lon": -13.416667
+  },
+  {
+    "id": "LACANAU_LARGE",
+    "name": "Lacanau",
+    "country": "France",
+    "lat": 45.038733,
+    "lon": -1.568933
+  },
+  {
+    "id": "LANILDUT",
+    "name": "L'Aber Ildut",
+    "country": "France",
+    "lat": 48.471167,
+    "lon": -4.7545
+  },
+  {
+    "id": "LARMOR-BADEN",
+    "name": "Larmor-Baden",
+    "country": "France",
+    "lat": 47.581667,
+    "lon": -2.895
+  },
+  {
+    "id": "LA_COTINIERE",
+    "name": "La Cotinière",
+    "country": "France",
+    "lat": 45.914167,
+    "lon": -1.325833
+  },
+  {
+    "id": "LA_DESIRADE",
+    "name": "La Désirade",
+    "country": "France (Guadeloupe)",
+    "lat": 16.302667,
+    "lon": -61.072667
+  },
+  {
+    "id": "LA_FIGUEIRETTE",
+    "name": "La Figueirette",
+    "country": "France",
+    "lat": 43.483533,
+    "lon": 6.933767
+  },
+  {
+    "id": "LA_PALMYRE",
+    "name": "La Palmyre",
+    "country": "France",
+    "lat": 45.6593,
+    "lon": -1.146183
+  },
+  {
+    "id": "LA_ROCHE",
+    "name": "La Roche",
+    "country": "France (Île Maré)",
+    "lat": -21.461667,
+    "lon": 168.038333
+  },
+  {
+    "id": "LA_ROCHELLE-PALLICE",
+    "name": "La Rochelle - La Pallice",
+    "country": "France",
+    "lat": 46.16,
+    "lon": -1.221667
+  },
+  {
+    "id": "LA_TRINITE-SUR-MER",
+    "name": "La Trinité-sur-Mer",
+    "country": "France",
+    "lat": 47.5875,
+    "lon": -3.025556
+  },
+  {
+    "id": "LA_TRINITE_MARTINIQUE",
+    "name": "La Trinité",
+    "country": "France (Martinique)",
+    "lat": 14.741167,
+    "lon": -60.9565
+  },
+  {
+    "id": "LEAVA_FUTUNA",
+    "name": "Leava (Futuna)",
+    "country": "France (Îles Futuna et Alofi)",
+    "lat": -14.296667,
+    "lon": -178.163333
+  },
+  {
+    "id": "LESCONIL",
+    "name": "Lesconil",
+    "country": "France",
+    "lat": 47.795167,
+    "lon": -4.211333
+  },
+  {
+    "id": "LES_ARDENTES",
+    "name": "Les Ardentes",
+    "country": "France",
+    "lat": 48.964833,
+    "lon": -1.8605
+  },
+  {
+    "id": "LES_HATTES",
+    "name": "Pointe Française (Pointe des Hattes)",
+    "country": "France (Guyane)",
+    "lat": 5.744967,
+    "lon": -53.9533
+  },
+  {
+    "id": "LES_HEAUX-DE-BREHAT",
+    "name": "Les Héaux-de-Bréhat",
+    "country": "France",
+    "lat": 48.908144,
+    "lon": -3.083333
+  },
+  {
+    "id": "LES_MINQUIERS",
+    "name": "Les Minquiers",
+    "country": "Îles Anglo-Normandes",
+    "lat": 48.893611,
+    "lon": -2.433333
+  },
+  {
+    "id": "LES_OITELLIERES",
+    "name": "Île des Hébihens",
+    "country": "France",
+    "lat": 48.616667,
+    "lon": -2.21
+  },
+  {
+    "id": "LES_SABLES-D_OLONNE",
+    "name": "Les Sables d'Olonne",
+    "country": "France",
+    "lat": 46.4975,
+    "lon": -1.793611
+  },
+  {
+    "id": "LEZARDRIEUX_PORT",
+    "name": "Lézardrieux",
+    "country": "France",
+    "lat": 48.783333,
+    "lon": -3.1
+  },
+  {
+    "id": "LE_CONQUET",
+    "name": "Le Conquet",
+    "country": "France",
+    "lat": 48.359533,
+    "lon": -4.782833
+  },
+  {
+    "id": "LE_CROISIC",
+    "name": "Le Croisic",
+    "country": "France",
+    "lat": 47.3,
+    "lon": -2.516667
+  },
+  {
+    "id": "LE_CROUESTY",
+    "name": "Port du Crouesty",
+    "country": "France",
+    "lat": 47.5426,
+    "lon": -2.89495
+  },
+  {
+    "id": "LE_DELLEC",
+    "name": "Le Dellec",
+    "country": "France",
+    "lat": 48.353667,
+    "lon": -4.562
+  },
+  {
+    "id": "LE_FRANCOIS",
+    "name": "Le François",
+    "country": "France (Martinique)",
+    "lat": 14.622333,
+    "lon": -60.888667
+  },
+  {
+    "id": "LE_GRAND_CHARPENTIER",
+    "name": "Le Grand Charpentier",
+    "country": "France",
+    "lat": 47.215,
+    "lon": -2.316944
+  },
+  {
+    "id": "LE_GUILVINEC",
+    "name": "Le Guilvinec",
+    "country": "France",
+    "lat": 47.794167,
+    "lon": -4.2785
+  },
+  {
+    "id": "LE_HAVRE",
+    "name": "Le Havre",
+    "country": "France",
+    "lat": 49.481667,
+    "lon": 0.106167
+  },
+  {
+    "id": "LE_LARIVOT",
+    "name": "Le Larivot",
+    "country": "France (Guyane)",
+    "lat": 4.905333,
+    "lon": -52.362667
+  },
+  {
+    "id": "LE_LEGUE_BOUEE",
+    "name": "Le Légué (Bouée)",
+    "country": "France",
+    "lat": 48.566667,
+    "lon": -2.683333
+  },
+  {
+    "id": "LE_LOGEO",
+    "name": "Le Logeo",
+    "country": "France",
+    "lat": 47.547833,
+    "lon": -2.8455
+  },
+  {
+    "id": "LE_MARIN",
+    "name": "Le Marin",
+    "country": "France (Martinique)",
+    "lat": 14.466667,
+    "lon": -60.866667
+  },
+  {
+    "id": "LE_PALAIS",
+    "name": "Le Palais (Belle-Île)",
+    "country": "France",
+    "lat": 47.347667,
+    "lon": -3.152167
+  },
+  {
+    "id": "LE_POULDU",
+    "name": "Le Pouldu",
+    "country": "France",
+    "lat": 47.762,
+    "lon": -3.542667
+  },
+  {
+    "id": "LE_POULIGUEN",
+    "name": "Le Pouliguen",
+    "country": "France",
+    "lat": 47.251667,
+    "lon": -2.403333
+  },
+  {
+    "id": "LE_ROBERT",
+    "name": "Le Robert",
+    "country": "France (Martinique)",
+    "lat": 14.678,
+    "lon": -60.940833
+  },
+  {
+    "id": "LE_SENEQUET",
+    "name": "Le Sénéquet",
+    "country": "France",
+    "lat": 49.099,
+    "lon": -1.685167
+  },
+  {
+    "id": "LE_TOUQUET",
+    "name": "Le Touquet-Étaples",
+    "country": "France",
+    "lat": 50.5153,
+    "lon": 1.561
+  },
+  {
+    "id": "LE_TREPORT",
+    "name": "Le Tréport",
+    "country": "France",
+    "lat": 50.066667,
+    "lon": 1.366667
+  },
+  {
+    "id": "LE_VAUCLIN",
+    "name": "Le Vauclin",
+    "country": "France (Martinique)",
+    "lat": 14.546,
+    "lon": -60.833667
+  },
+  {
+    "id": "LIBREVILLE",
+    "name": "Libreville",
+    "country": "Gabon",
+    "lat": 0.4,
+    "lon": 9.433333
+  },
+  {
+    "id": "LOCMARIAQUER",
+    "name": "Locmariaquer",
+    "country": "France",
+    "lat": 47.57,
+    "lon": -2.93
+  },
+  {
+    "id": "LOCQUEMEAU",
+    "name": "Locquemeau",
+    "country": "France",
+    "lat": 48.725,
+    "lon": -3.581667
+  },
+  {
+    "id": "LOCQUIREC",
+    "name": "Locquirec",
+    "country": "France",
+    "lat": 48.7,
+    "lon": -3.633333
+  },
+  {
+    "id": "LOCTUDY",
+    "name": "Loctudy",
+    "country": "France",
+    "lat": 47.835,
+    "lon": -4.173333
+  },
+  {
+    "id": "LOME",
+    "name": "Lomé",
+    "country": "Togo",
+    "lat": 6.133333,
+    "lon": 1.283333
+  },
+  {
+    "id": "LONGONI",
+    "name": "Longoni",
+    "country": "France (Mayotte)",
+    "lat": -12.724167,
+    "lon": 45.161667
+  },
+  {
+    "id": "L_ECREVIERE",
+    "name": "Bouée Ecrevière",
+    "country": "Îles Anglo-Normandes",
+    "lat": 49.255,
+    "lon": -1.868333
+  },
+  {
+    "id": "L_HERBAUDIERE",
+    "name": "L'Herbaudière (Île de Noirmoutier)",
+    "country": "France",
+    "lat": 47.026667,
+    "lon": -2.298333
+  },
+  {
+    "id": "MAHAMATE",
+    "name": "Mahamaté",
+    "country": "France (Grande Terre)",
+    "lat": -20.293667,
+    "lon": 164.484167
+  },
+  {
+    "id": "MAKATEA",
+    "name": "Makatea",
+    "country": "France (Archipel des Tuamotu)",
+    "lat": -15.822778,
+    "lon": -148.280556
+  },
+  {
+    "id": "MAMIE",
+    "name": "Rivière de Mamié (Entrée)",
+    "country": "France (Grande Terre)",
+    "lat": -22.05,
+    "lon": 166.8925
+  },
+  {
+    "id": "MARIE-GALANTE_GD_BOURG",
+    "name": "Marie-Galante",
+    "country": "France (Guadeloupe)",
+    "lat": 15.880167,
+    "lon": -61.317
+  },
+  {
+    "id": "MARSEILLE",
+    "name": "Marseille (Corniche)",
+    "country": "France",
+    "lat": 43.278789,
+    "lon": 5.353736
+  },
+  {
+    "id": "MATAVAI",
+    "name": "Matavai",
+    "country": "France (Archipel de la Société)",
+    "lat": -17.516667,
+    "lon": -149.516667
+  },
+  {
+    "id": "MAZAGAN",
+    "name": "El Jadida (Mazagan)",
+    "country": "Maroc",
+    "lat": 33.266667,
+    "lon": -8.5
+  },
+  {
+    "id": "MEHDIA",
+    "name": "Mehdia",
+    "country": "Maroc",
+    "lat": 34.266667,
+    "lon": -6.666667
+  },
+  {
+    "id": "MIMIZAN",
+    "name": "Mimizan",
+    "country": "France",
+    "lat": 44.216667,
+    "lon": -1.3
+  },
+  {
+    "id": "MOHAMMEDIA",
+    "name": "Mohammedia",
+    "country": "Maroc",
+    "lat": 33.716667,
+    "lon": -7.4
+  },
+  {
+    "id": "MOLENE_NORD",
+    "name": "Île Molène",
+    "country": "France",
+    "lat": 48.4035,
+    "lon": -4.954667
+  },
+  {
+    "id": "MONACO",
+    "name": "Monaco",
+    "country": "Principauté de Monaco",
+    "lat": 43.732814,
+    "lon": 7.423936
+  },
+  {
+    "id": "MOOREA_HAAPITI",
+    "name": "Haapiti",
+    "country": "France (Archipel de la Société)",
+    "lat": -17.571667,
+    "lon": -149.866667
+  },
+  {
+    "id": "MOOREA_PAPETOAI",
+    "name": "Papetoai",
+    "country": "France (Archipel de la Société)",
+    "lat": -17.491667,
+    "lon": -149.871667
+  },
+  {
+    "id": "MORGAT",
+    "name": "Morgat",
+    "country": "France",
+    "lat": 48.2245,
+    "lon": -4.497333
+  },
+  {
+    "id": "MORLAIX_PEN_AL_LANN",
+    "name": "Château du Taureau",
+    "country": "France",
+    "lat": 48.683333,
+    "lon": -3.883333
+  },
+  {
+    "id": "MURUROA_ANEMONE",
+    "name": "Mururoa",
+    "country": "France (Polynésie française)",
+    "lat": -21.833333,
+    "lon": -138.783333
+  },
+  {
+    "id": "NEPOUI",
+    "name": "Mueo (Nepoui)",
+    "country": "France (Grande Terre)",
+    "lat": -21.3355,
+    "lon": 164.987
+  },
+  {
+    "id": "NICE",
+    "name": "Nice",
+    "country": "France",
+    "lat": 43.6955,
+    "lon": 7.285267
+  },
+  {
+    "id": "NOUADHIBOU",
+    "name": "Nouadhibou",
+    "country": "Mauritanie",
+    "lat": 20.9,
+    "lon": -17.016667
+  },
+  {
+    "id": "NOUAKCHOTT",
+    "name": "Nouakchott",
+    "country": "Mauritanie",
+    "lat": 17.989333,
+    "lon": -16.036833
+  },
+  {
+    "id": "NOUMEA_CHALEIX",
+    "name": "Nouméa - Chaleix",
+    "country": "France (Grande Terre)",
+    "lat": -22.292,
+    "lon": 166.435
+  },
+  {
+    "id": "NOUMEA_NUMBO",
+    "name": "Nouméa - Numbo",
+    "country": "France (Nouvelle-Calédonie)",
+    "lat": -22.242006,
+    "lon": 166.416108
+  },
+  {
+    "id": "N_DIE",
+    "name": "Îlot N'Dié",
+    "country": "France (Grande Terre)",
+    "lat": -22.52,
+    "lon": 167.194333
+  },
+  {
+    "id": "N_DO",
+    "name": "Îlot N'Do",
+    "country": "France (Grande Terre)",
+    "lat": -22.683333,
+    "lon": 166.971833
+  },
+  {
+    "id": "OMONVILLE-LA-ROGUE",
+    "name": "Omonville-la-Rogue",
+    "country": "France",
+    "lat": 49.713833,
+    "lon": -1.834667
+  },
+  {
+    "id": "OUANO",
+    "name": "Ouano",
+    "country": "France (Grande Terre)",
+    "lat": -21.840833,
+    "lon": 165.81
+  },
+  {
+    "id": "OUARA",
+    "name": "Baie Ouara",
+    "country": "France (Grande Terre)",
+    "lat": -22.423,
+    "lon": 166.843333
+  },
+  {
+    "id": "OUESSANT_LAMPAUL",
+    "name": "Baie de Lampaul (Île d'Ouessant)",
+    "country": "France",
+    "lat": 48.45,
+    "lon": -5.1
+  },
+  {
+    "id": "OUINNE",
+    "name": "Baie Ouinné",
+    "country": "France (Grande Terre)",
+    "lat": -21.982917,
+    "lon": 166.683333
+  },
+  {
+    "id": "OUISTREHAM",
+    "name": "Ouistreham",
+    "country": "France",
+    "lat": 49.283333,
+    "lon": -0.25
+  },
+  {
+    "id": "PAAGOUMENE",
+    "name": "Paagoumène",
+    "country": "France (Grande Terre)",
+    "lat": -20.483611,
+    "lon": 164.175336
+  },
+  {
+    "id": "PAIMPOL",
+    "name": "Paimpol",
+    "country": "France",
+    "lat": 48.790333,
+    "lon": -2.955333
+  },
+  {
+    "id": "PAPEETE_FARE-UTE",
+    "name": "Papeete",
+    "country": "France (Polynésie française)",
+    "lat": -17.533333,
+    "lon": -149.57
+  },
+  {
+    "id": "PASSAGE_SAINT-ARMEL",
+    "name": "Saint-Armel (Le Passage)",
+    "country": "France",
+    "lat": 47.591333,
+    "lon": -2.715
+  },
+  {
+    "id": "PENERF",
+    "name": "Pénerf",
+    "country": "France",
+    "lat": 47.514333,
+    "lon": -2.623833
+  },
+  {
+    "id": "PERROS-GUIREC_TRESTRAOU",
+    "name": "Perros-Guirec",
+    "country": "France",
+    "lat": 48.82,
+    "lon": -3.458333
+  },
+  {
+    "id": "PLOGOFF",
+    "name": "Plogoff",
+    "country": "France",
+    "lat": 48.024,
+    "lon": -4.698667
+  },
+  {
+    "id": "PLOGOFF_PORT-DU-VORLEN",
+    "name": "Port du Vorlen",
+    "country": "France",
+    "lat": 48.053,
+    "lon": -4.7125
+  },
+  {
+    "id": "PLOUMANACH",
+    "name": "Ploumanac'h",
+    "country": "France",
+    "lat": 48.836667,
+    "lon": -3.486
+  },
+  {
+    "id": "POAMBOA",
+    "name": "Pouembout",
+    "country": "France (Grande Terre)",
+    "lat": -21.116667,
+    "lon": 164.833333
+  },
+  {
+    "id": "POINGAM",
+    "name": "Poingam",
+    "country": "France (Grande Terre)",
+    "lat": -20.076667,
+    "lon": 164.025
+  },
+  {
+    "id": "POINTE-A-PITRE",
+    "name": "Pointe-à-Pitre",
+    "country": "France (Guadeloupe)",
+    "lat": 16.224414,
+    "lon": -61.531336
+  },
+  {
+    "id": "POINTE-AIGUILLON",
+    "name": "Pointe de l'Aiguillon",
+    "country": "France",
+    "lat": 46.2575,
+    "lon": -1.190833
+  },
+  {
+    "id": "POINTE-DE-PANDOP",
+    "name": "Pointe de Pandop",
+    "country": "France (Grande Terre)",
+    "lat": -20.5805,
+    "lon": 164.2735
+  },
+  {
+    "id": "POINTE_DES_GALETS",
+    "name": "Pointe des Galets",
+    "country": "France (La Réunion)",
+    "lat": -20.935611,
+    "lon": 55.286972
+  },
+  {
+    "id": "POINTE_DE_GATSEAU",
+    "name": "Pointe de Gatseau",
+    "country": "France",
+    "lat": 45.799167,
+    "lon": -1.236667
+  },
+  {
+    "id": "POINTE_DE_SAINT-GILDAS",
+    "name": "Pointe de Saint-Gildas",
+    "country": "France",
+    "lat": 47.14,
+    "lon": -2.246667
+  },
+  {
+    "id": "POINTE_D_AGON",
+    "name": "Pointe d'Agon",
+    "country": "France",
+    "lat": 48.9885,
+    "lon": -1.621833
+  },
+  {
+    "id": "POINTE_NOIRE",
+    "name": "Pointe-Noire",
+    "country": "Congo",
+    "lat": -4.783333,
+    "lon": 11.833333
+  },
+  {
+    "id": "PONERIHOUEN",
+    "name": "Ponérihouen",
+    "country": "France (Grande Terre)",
+    "lat": -21.06,
+    "lon": 165.407667
+  },
+  {
+    "id": "PONT_SEUDRE",
+    "name": "Pont aval de la Seudre",
+    "country": "France",
+    "lat": 45.799561,
+    "lon": -1.137801
+  },
+  {
+    "id": "PORNIC",
+    "name": "Pornic",
+    "country": "France",
+    "lat": 47.109167,
+    "lon": -2.113667
+  },
+  {
+    "id": "PORNICHET",
+    "name": "Pornichet",
+    "country": "France",
+    "lat": 47.258333,
+    "lon": -2.346667
+  },
+  {
+    "id": "PORO",
+    "name": "Poro",
+    "country": "France (Grande Terre)",
+    "lat": -21.305,
+    "lon": 165.718333
+  },
+  {
+    "id": "PORT-AUX-FRANCAIS",
+    "name": "Port-aux-Français",
+    "country": "France (Îles Kerguelen)",
+    "lat": -49.35,
+    "lon": 70.216667
+  },
+  {
+    "id": "PORT-BENI",
+    "name": "Port-Béni",
+    "country": "France",
+    "lat": 48.847167,
+    "lon": -3.172333
+  },
+  {
+    "id": "PORT-BLOC",
+    "name": "Pointe de Grave",
+    "country": "France",
+    "lat": 45.568667,
+    "lon": -1.066667
+  },
+  {
+    "id": "PORT-BOISE",
+    "name": "Port Boisé",
+    "country": "France (Grande Terre)",
+    "lat": -22.348333,
+    "lon": 166.963333
+  },
+  {
+    "id": "PORT-COMBUI",
+    "name": "Port-Combui",
+    "country": "France (Grande Terre)",
+    "lat": -21.806667,
+    "lon": 166.507167
+  },
+  {
+    "id": "PORT-EN-BESSIN",
+    "name": "Port-en-Bessin",
+    "country": "France",
+    "lat": 49.351389,
+    "lon": -0.755556
+  },
+  {
+    "id": "PORT-GENTIL",
+    "name": "Port-Gentil",
+    "country": "Gabon",
+    "lat": -0.713333,
+    "lon": 8.79
+  },
+  {
+    "id": "PORT-HALIGUEN",
+    "name": "Port-Haliguen",
+    "country": "France",
+    "lat": 47.483333,
+    "lon": -3.1
+  },
+  {
+    "id": "PORT-JOINVILLE",
+    "name": "Port-Joinville (Île d'Yeu)",
+    "country": "France",
+    "lat": 46.726667,
+    "lon": -2.348
+  },
+  {
+    "id": "PORT-LOUIS_LOCMALO",
+    "name": "Port-Louis (Locmalo)",
+    "country": "France",
+    "lat": 47.7055,
+    "lon": -3.345333
+  },
+  {
+    "id": "PORT-MARIA",
+    "name": "Port-Maria",
+    "country": "France",
+    "lat": 47.48333,
+    "lon": -3.1333
+  },
+  {
+    "id": "PORT-MARTIN",
+    "name": "Port-Martin",
+    "country": "France (Terre Adélie)",
+    "lat": -66.833333,
+    "lon": 141.416667
+  },
+  {
+    "id": "PORT-NAVALO",
+    "name": "Port-Navalo",
+    "country": "France",
+    "lat": 47.55,
+    "lon": -2.916667
+  },
+  {
+    "id": "PORT-TUDY",
+    "name": "Port-Tudy",
+    "country": "France",
+    "lat": 47.644583,
+    "lon": -3.446306
+  },
+  {
+    "id": "PORT-VENDRES",
+    "name": "Port-Vendres",
+    "country": "France",
+    "lat": 42.520044,
+    "lon": 3.107369
+  },
+  {
+    "id": "PORTBAIL",
+    "name": "Portbail",
+    "country": "France",
+    "lat": 49.306833,
+    "lon": -1.744667
+  },
+  {
+    "id": "PORTIVY",
+    "name": "Portivy",
+    "country": "France",
+    "lat": 47.531333,
+    "lon": -3.147333
+  },
+  {
+    "id": "PORTSALL",
+    "name": "Portsall",
+    "country": "France",
+    "lat": 48.566667,
+    "lon": -4.716667
+  },
+  {
+    "id": "PORT_CAMARGUE",
+    "name": "Port Camargue",
+    "country": "France",
+    "lat": 43.520333,
+    "lon": 4.126333
+  },
+  {
+    "id": "PORT_COMMERCE_LORIENT",
+    "name": "Lorient (Port de commerce)",
+    "country": "France",
+    "lat": 47.7375,
+    "lon": -3.3545
+  },
+  {
+    "id": "PORT_DE_BOUC",
+    "name": "Port-de-Bouc",
+    "country": "France",
+    "lat": 43.398333,
+    "lon": 4.983611
+  },
+  {
+    "id": "PORT_DE_BOULARI",
+    "name": "Port de Boulari",
+    "country": "France (Grande Terre)",
+    "lat": -22.233333,
+    "lon": 166.525
+  },
+  {
+    "id": "PORT_DE_PRONY",
+    "name": "Port de Prony",
+    "country": "France (Grande Terre)",
+    "lat": -22.348333,
+    "lon": 166.89
+  },
+  {
+    "id": "PORT_FERREOL",
+    "name": "Port Ferréol",
+    "country": "France",
+    "lat": 43.359067,
+    "lon": 6.7176
+  },
+  {
+    "id": "PORT_LA_FORET",
+    "name": "Port-la-Forêt",
+    "country": "France",
+    "lat": 47.901,
+    "lon": -3.973833
+  },
+  {
+    "id": "PORT_LA_NOUVELLE",
+    "name": "Port-la-Nouvelle",
+    "country": "France",
+    "lat": 43.015278,
+    "lon": 3.061944
+  },
+  {
+    "id": "PORT_MANECH",
+    "name": "Port Manec'h",
+    "country": "France",
+    "lat": 47.800833,
+    "lon": -3.7385
+  },
+  {
+    "id": "PORT_SONARA",
+    "name": "Port Sonara",
+    "country": "Cameroun",
+    "lat": 4.005833,
+    "lon": 9.126
+  },
+  {
+    "id": "POUEBO",
+    "name": "Pouébo",
+    "country": "France (Grande Terre)",
+    "lat": -20.378333,
+    "lon": 164.593333
+  },
+  {
+    "id": "POUHEVA_MAKEMO",
+    "name": "Makemo",
+    "country": "France (Archipel des Tuamotu)",
+    "lat": -16.628333,
+    "lon": -143.566667
+  },
+  {
+    "id": "POYA",
+    "name": "Poya",
+    "country": "France (Grande Terre)",
+    "lat": -21.403333,
+    "lon": 165.11
+  },
+  {
+    "id": "PRIMEL",
+    "name": "Anse de Primel",
+    "country": "France",
+    "lat": 48.716667,
+    "lon": -3.833333
+  },
+  {
+    "id": "PTE_DE_GRAVE_LE_VERDON",
+    "name": "Le Verdon-sur-Mer",
+    "country": "France",
+    "lat": 45.546333,
+    "lon": -1.040833
+  },
+  {
+    "id": "QUAI_DE_FARE",
+    "name": "Mouillage de Fare",
+    "country": "France (Archipel de la Société)",
+    "lat": -16.716667,
+    "lon": -151.033333
+  },
+  {
+    "id": "RABAT",
+    "name": "Rabat",
+    "country": "Maroc",
+    "lat": 34.033333,
+    "lon": -6.833333
+  },
+  {
+    "id": "RAIRUA",
+    "name": "Raivavae",
+    "country": "France (Polynésie française)",
+    "lat": -23.859333,
+    "lon": -147.6855
+  },
+  {
+    "id": "RAPA",
+    "name": "Rapa",
+    "country": "France (Archipel des Australes)",
+    "lat": -27.6145,
+    "lon": -144.320833
+  },
+  {
+    "id": "RECIF_MTITI",
+    "name": "Mtiti",
+    "country": "France (Mayotte)",
+    "lat": -12.923611,
+    "lon": 45.063333
+  },
+  {
+    "id": "RHO",
+    "name": "Baie de Ro",
+    "country": "France (Île Maré)",
+    "lat": -21.393333,
+    "lon": 167.87
+  },
+  {
+    "id": "RICHARD",
+    "name": "Richard",
+    "country": "France",
+    "lat": 45.453667,
+    "lon": -0.92305
+  },
+  {
+    "id": "RIKITEA",
+    "name": "Rikitea",
+    "country": "France (Polynésie française)",
+    "lat": -23.116667,
+    "lon": -134.966667
+  },
+  {
+    "id": "ROCHERS_NOIRS",
+    "name": "Rochers Noirs - Tubuai",
+    "country": "France (Archipel des Australes)",
+    "lat": -23.3405,
+    "lon": -149.475167
+  },
+  {
+    "id": "ROCHES_DOUVRES",
+    "name": "Les Roches Douvres",
+    "country": "France",
+    "lat": 49.104167,
+    "lon": -2.813333
+  },
+  {
+    "id": "ROSCOFF",
+    "name": "Roscoff",
+    "country": "France",
+    "lat": 48.718694,
+    "lon": -3.965694
+  },
+  {
+    "id": "ROYAN",
+    "name": "Royan",
+    "country": "France",
+    "lat": 45.619333,
+    "lon": -1.028
+  },
+  {
+    "id": "RUYTINGEN_SW",
+    "name": "Ruytingen",
+    "country": "France",
+    "lat": 51.099167,
+    "lon": 1.780333
+  },
+  {
+    "id": "SADA",
+    "name": "Sada - Baie de Chiconi",
+    "country": "France (Mayotte)",
+    "lat": -12.84,
+    "lon": 45.1
+  },
+  {
+    "id": "SAFI",
+    "name": "Safi",
+    "country": "Maroc",
+    "lat": 32.308333,
+    "lon": -9.25
+  },
+  {
+    "id": "SAFI_SUD",
+    "name": "Nouveau Port de Safi",
+    "country": "Maroc",
+    "lat": 32.1715,
+    "lon": -9.268333
+  },
+  {
+    "id": "SAINT-CAST",
+    "name": "Saint-Cast",
+    "country": "France",
+    "lat": 48.638333,
+    "lon": -2.243333
+  },
+  {
+    "id": "SAINT-DENIS_D_OLERON",
+    "name": "Saint-Denis d'Oléron",
+    "country": "France",
+    "lat": 46.036833,
+    "lon": -1.372333
+  },
+  {
+    "id": "SAINT-GERMAIN-SUR-AY",
+    "name": "Saint-Germain-sur-Ay",
+    "country": "France",
+    "lat": 49.2,
+    "lon": -1.666667
+  },
+  {
+    "id": "SAINT-GUENOLE",
+    "name": "Saint-Guénolé",
+    "country": "France",
+    "lat": 47.814,
+    "lon": -4.3825
+  },
+  {
+    "id": "SAINT-LAURENT_DU_MARONI",
+    "name": "Saint-Laurent du Maroni",
+    "country": "France (Guyane)",
+    "lat": 5.5,
+    "lon": -54.033333
+  },
+  {
+    "id": "SAINT-LEU",
+    "name": "Saint-Leu",
+    "country": "France (La Réunion)",
+    "lat": -21.167667,
+    "lon": 55.285333
+  },
+  {
+    "id": "SAINT-MALO",
+    "name": "Saint-Malo",
+    "country": "France",
+    "lat": 48.641167,
+    "lon": -2.0275
+  },
+  {
+    "id": "SAINT-MARTIN_DE_RE",
+    "name": "Saint-Martin-de-Ré (Île de Ré)",
+    "country": "France",
+    "lat": 46.208,
+    "lon": -1.3655
+  },
+  {
+    "id": "SAINT-MARTIN_MARIGOT",
+    "name": "Saint-Martin Marigot",
+    "country": "France (Saint-Martin)",
+    "lat": 18.071,
+    "lon": -63.086667
+  },
+  {
+    "id": "SAINT-NAZAIRE",
+    "name": "Saint-Nazaire",
+    "country": "France",
+    "lat": 47.266944,
+    "lon": -2.201667
+  },
+  {
+    "id": "SAINT-PIERRE_LA_REUNION",
+    "name": "Saint-Pierre",
+    "country": "France (La Réunion)",
+    "lat": -21.345167,
+    "lon": 55.477667
+  },
+  {
+    "id": "SAINT-PIERRE_MARTINIQUE",
+    "name": "Saint-Pierre",
+    "country": "France (Martinique)",
+    "lat": 14.739667,
+    "lon": -61.180333
+  },
+  {
+    "id": "SAINT-QUAY-PORTRIEUX",
+    "name": "Saint-Quay-Portrieux",
+    "country": "France",
+    "lat": 48.6475,
+    "lon": -2.818056
+  },
+  {
+    "id": "SAINT-VAAST-LA-HOUGUE",
+    "name": "Saint-Vaast-la-Hougue",
+    "country": "France",
+    "lat": 49.587667,
+    "lon": -1.264333
+  },
+  {
+    "id": "SAINT-VALERY-EN-CAUX",
+    "name": "Saint-Valery-en-Caux",
+    "country": "France",
+    "lat": 49.883333,
+    "lon": 0.72
+  },
+  {
+    "id": "SAINTE_EVETTE",
+    "name": "Sainte Evette",
+    "country": "France",
+    "lat": 48.005667,
+    "lon": -4.554167
+  },
+  {
+    "id": "SAINTE_MARIE_LA_REUNION",
+    "name": "Sainte-Marie",
+    "country": "France (La Réunion)",
+    "lat": -20.892167,
+    "lon": 55.537
+  },
+  {
+    "id": "SAINT_BRIAC_SUR_MER",
+    "name": "Saint-Briac-sur-Mer",
+    "country": "France",
+    "lat": 48.634,
+    "lon": -2.1685
+  },
+  {
+    "id": "SAINT_HELIER",
+    "name": "Saint Helier",
+    "country": "Îles Anglo-Normandes",
+    "lat": 49.183333,
+    "lon": -2.116667
+  },
+  {
+    "id": "SAINT_LOUIS",
+    "name": "Saint-Louis",
+    "country": "Sénégal",
+    "lat": 16,
+    "lon": -16.516667
+  },
+  {
+    "id": "SANDETTIE_EST",
+    "name": "Banc du Sandettié",
+    "country": "France",
+    "lat": 51.25,
+    "lon": 2.05
+  },
+  {
+    "id": "SAN_PEDRO",
+    "name": "San Pedro",
+    "country": "Côte d''Ivoire",
+    "lat": 4.733333,
+    "lon": -6.610283
+  },
+  {
+    "id": "SASSANDRA",
+    "name": "Sassandra",
+    "country": "Côte d''Ivoire",
+    "lat": 4.95,
+    "lon": -6.083333
+  },
+  {
+    "id": "SELAATA",
+    "name": "Selaata",
+    "country": "Liban",
+    "lat": 34.28475,
+    "lon": 35.652483
+  },
+  {
+    "id": "SETE",
+    "name": "Port de Sète",
+    "country": "France",
+    "lat": 43.397642,
+    "lon": 3.699108
+  },
+  {
+    "id": "SFAX",
+    "name": "Sfax",
+    "country": "Tunisie",
+    "lat": 34.733333,
+    "lon": 10.766667
+  },
+  {
+    "id": "SOCOA",
+    "name": "Saint-Jean-de-Luz",
+    "country": "France",
+    "lat": 43.395,
+    "lon": -1.681667
+  },
+  {
+    "id": "SOLENZARA",
+    "name": "Solenzara",
+    "country": "France",
+    "lat": 41.8568,
+    "lon": 9.403817
+  },
+  {
+    "id": "SOUR",
+    "name": "Sour",
+    "country": "Liban",
+    "lat": 33.274167,
+    "lon": 35.2
+  },
+  {
+    "id": "ST-GILLES-CROIX-DE-VIE",
+    "name": "Saint-Gilles-Croix-de-Vie",
+    "country": "France",
+    "lat": 46.696667,
+    "lon": -1.9425
+  },
+  {
+    "id": "ST-PETER_PORT",
+    "name": "Guernsey (St Peter Port)",
+    "country": "Îles Anglo-Normandes",
+    "lat": 49.45,
+    "lon": -2.516667
+  },
+  {
+    "id": "SURPRISE",
+    "name": "Île Surprise",
+    "country": "France (Récifs D''Entrecasteaux)",
+    "lat": -18.479483,
+    "lon": 163.085917
+  },
+  {
+    "id": "TADINE",
+    "name": "Baie de Tadine",
+    "country": "France (Île Maré)",
+    "lat": -21.553333,
+    "lon": 167.88
+  },
+  {
+    "id": "TAHANEA",
+    "name": "Tahanea",
+    "country": "France (Archipel des Tuamotu)",
+    "lat": -16.866667,
+    "lon": -144.666667
+  },
+  {
+    "id": "TAIOHAE_SHOM",
+    "name": "Taiohae",
+    "country": "France (Polynésie française)",
+    "lat": -8.916667,
+    "lon": -140.1
+  },
+  {
+    "id": "TAMAJARUSH",
+    "name": "Tamajarush",
+    "country": "Maroc",
+    "lat": 29.55,
+    "lon": -10.066667
+  },
+  {
+    "id": "TAN-TAN",
+    "name": "Tan-Tan",
+    "country": "Maroc",
+    "lat": 28.5,
+    "lon": -11.35
+  },
+  {
+    "id": "TANGER",
+    "name": "Tanger",
+    "country": "Maroc",
+    "lat": 35.783333,
+    "lon": -5.8
+  },
+  {
+    "id": "TANGER_MED",
+    "name": "Tanger Med",
+    "country": "Maroc",
+    "lat": 35.9,
+    "lon": -5.483333
+  },
+  {
+    "id": "TAO",
+    "name": "Tao",
+    "country": "France (Grande Terre)",
+    "lat": -20.560833,
+    "lon": 164.808333
+  },
+  {
+    "id": "TARFAYA",
+    "name": "Tarfaya",
+    "country": "Maroc",
+    "lat": 27.941944,
+    "lon": -12.935472
+  },
+  {
+    "id": "TARIFA",
+    "name": "Tarifa",
+    "country": "Espagne",
+    "lat": 36,
+    "lon": -5.6
+  },
+  {
+    "id": "TAUTIRA",
+    "name": "Tautira",
+    "country": "France (Archipel de la Société)",
+    "lat": -17.755167,
+    "lon": -149.156667
+  },
+  {
+    "id": "TEAVAROA",
+    "name": "Teavaroa",
+    "country": "France (Archipel des Tuamotu)",
+    "lat": -14.474667,
+    "lon": -145.037167
+  },
+  {
+    "id": "TEHERE",
+    "name": "Tehere",
+    "country": "France (Archipel des Tuamotu)",
+    "lat": -15.316667,
+    "lon": -146.4
+  },
+  {
+    "id": "THIO",
+    "name": "Thio",
+    "country": "France (Nouvelle-Calédonie)",
+    "lat": -21.612833,
+    "lon": 166.248333
+  },
+  {
+    "id": "TIBARAMA",
+    "name": "Tibarama",
+    "country": "France (Grande Terre)",
+    "lat": -20.933083,
+    "lon": 165.371833
+  },
+  {
+    "id": "TIGA",
+    "name": "Tiga",
+    "country": "France (Île Tiga)",
+    "lat": -21.1,
+    "lon": 167.798333
+  },
+  {
+    "id": "TINDUFF",
+    "name": "Tinduff",
+    "country": "France",
+    "lat": 48.335833,
+    "lon": -4.3675
+  },
+  {
+    "id": "TOAMASINA",
+    "name": "Toamasina",
+    "country": "Madagascar",
+    "lat": -18.16,
+    "lon": 49.426667
+  },
+  {
+    "id": "TOAU",
+    "name": "Toau",
+    "country": "France (Archipel des Tuamotu)",
+    "lat": -15.866667,
+    "lon": -145.916667
+  },
+  {
+    "id": "TOLIARA",
+    "name": "Toliara",
+    "country": "Madagascar",
+    "lat": -23.372667,
+    "lon": 43.659
+  },
+  {
+    "id": "TOMO_NOUVELLE_CALEDONIE",
+    "name": "Tomo",
+    "country": "France (Grande Terre)",
+    "lat": -21.959167,
+    "lon": 166.138333
+  },
+  {
+    "id": "TOUHO",
+    "name": "Baie de Touho",
+    "country": "France (Grande Terre)",
+    "lat": -20.775,
+    "lon": 165.235833
+  },
+  {
+    "id": "TOULON",
+    "name": "Toulon",
+    "country": "France",
+    "lat": 43.122678,
+    "lon": 5.914669
+  },
+  {
+    "id": "TREBEURDEN",
+    "name": "Trébeurden",
+    "country": "France",
+    "lat": 48.770833,
+    "lon": -3.586667
+  },
+  {
+    "id": "TREGUIER",
+    "name": "Tréguier",
+    "country": "France",
+    "lat": 48.786333,
+    "lon": -3.219333
+  },
+  {
+    "id": "TREHIGUIER",
+    "name": "Tréhiguier",
+    "country": "France",
+    "lat": 47.495,
+    "lon": -2.44
+  },
+  {
+    "id": "TREZ-HIR",
+    "name": "Trez-Hir",
+    "country": "France",
+    "lat": 48.339667,
+    "lon": -4.699333
+  },
+  {
+    "id": "TRIPOLI_LIBAN",
+    "name": "Tripoli",
+    "country": "Liban",
+    "lat": 34.451667,
+    "lon": 35.8215
+  },
+  {
+    "id": "UALA",
+    "name": "Uala (Île Art)",
+    "country": "France (Îles Belep)",
+    "lat": -19.72,
+    "lon": 163.64
+  },
+  {
+    "id": "UTUROA",
+    "name": "Uturoa",
+    "country": "France (Archipel de la Société)",
+    "lat": -16.728833,
+    "lon": -151.442833
+  },
+  {
+    "id": "VAIARE",
+    "name": "Vaiare",
+    "country": "France (Archipel de la Société)",
+    "lat": -17.52,
+    "lon": -149.78
+  },
+  {
+    "id": "VAIRAO_OUTUTAATA",
+    "name": "Vairao Oututaata",
+    "country": "France (Archipel de la Société)",
+    "lat": -17.808,
+    "lon": -149.294333
+  },
+  {
+    "id": "VAITAPE_BORA-BORA",
+    "name": "Vaitape",
+    "country": "France (Archipel de la Société)",
+    "lat": -16.5075,
+    "lon": -151.753333
+  },
+  {
+    "id": "VANNES",
+    "name": "Vannes",
+    "country": "France",
+    "lat": 47.638333,
+    "lon": -2.760833
+  },
+  {
+    "id": "VAVOUTO",
+    "name": "Vavouto",
+    "country": "France (Grande Terre)",
+    "lat": -21.002833,
+    "lon": 164.6715
+  },
+  {
+    "id": "VERGOYER_EST",
+    "name": "Banc du Vergoyer",
+    "country": "France",
+    "lat": 50.594167,
+    "lon": 1.330333
+  },
+  {
+    "id": "VIEUX-BOUCAU",
+    "name": "Vieux-Boucau",
+    "country": "France",
+    "lat": 43.783333,
+    "lon": -1.416667
+  },
+  {
+    "id": "WADRILLA_OUVEA",
+    "name": "Wadrilla",
+    "country": "France (Île Ouvéa)",
+    "lat": -20.548833,
+    "lon": 166.561
+  },
+  {
+    "id": "WALLIS_HALALO",
+    "name": "Halalo",
+    "country": "France (Îles Wallis)",
+    "lat": -13.341667,
+    "lon": -176.225
+  },
+  {
+    "id": "WALLIS_MATA_UTU",
+    "name": "Mata-Utu",
+    "country": "France (Îles Wallis)",
+    "lat": -13.285,
+    "lon": -176.17
+  },
+  {
+    "id": "WE_LIFOU",
+    "name": "Wé",
+    "country": "France (Île Lifou)",
+    "lat": -20.916667,
+    "lon": 167.266667
+  },
+  {
+    "id": "WHARF_DE_PLUM",
+    "name": "Plum",
+    "country": "France (Grande Terre)",
+    "lat": -22.28,
+    "lon": 166.638056
+  },
+  {
+    "id": "WISSANT",
+    "name": "Wissant",
+    "country": "France",
+    "lat": 50.883333,
+    "lon": 1.666667
+  },
+  {
+    "id": "YANDE",
+    "name": "Yandé",
+    "country": "France (Îles Belep)",
+    "lat": -20.042167,
+    "lon": 163.790667
+  },
+  {
+    "id": "YATE",
+    "name": "Yaté",
+    "country": "France (Grande Terre)",
+    "lat": -22.156667,
+    "lon": 166.931667
+  },
+  {
+    "id": "ZEEBRUGGE",
+    "name": "Zeebrugge",
+    "country": null,
+    "lat": 51.35,
+    "lon": 3.2
+  },
+  {
+    "id": "OOSTENDE",
+    "name": "Oostende",
+    "country": null,
+    "lat": 51.233333,
+    "lon": 2.916667
+  },
+  {
+    "id": "NIEUWPOORT",
+    "name": "Nieuwpoort",
+    "country": null,
+    "lat": 51.15,
+    "lon": 2.716667
+  },
+  {
+    "id": "LE_CROTOY",
+    "name": "Le Crotoy",
+    "country": null,
+    "lat": 50.216667,
+    "lon": 1.633333
+  },
+  {
+    "id": "SAINT-VALERY-SUR-SOMME",
+    "name": "Saint-Valery-sur-Somme",
+    "country": null,
+    "lat": 50.183333,
+    "lon": 1.616667
+  },
+  {
+    "id": "LE_HOURDEL_RATT1",
+    "name": "Le Hourdel",
+    "country": null,
+    "lat": 50.216667,
+    "lon": 1.566667
+  },
+  {
+    "id": "FATOUVILLE",
+    "name": "PK 349,880 : Fatouville",
+    "country": null,
+    "lat": 49.431786,
+    "lon": 0.315964
+  },
+  {
+    "id": "TANCARVILLE",
+    "name": "PK 337,360 : Tancarville",
+    "country": null,
+    "lat": 49.483333,
+    "lon": 0.466667
+  },
+  {
+    "id": "SAINT-LEONARD",
+    "name": "PK 330,100 : St-Léonard",
+    "country": null,
+    "lat": 49.466667,
+    "lon": 0.533333
+  },
+  {
+    "id": "AIZIER",
+    "name": "PK 323,400 : Aizier",
+    "country": null,
+    "lat": 49.433333,
+    "lon": 0.616667
+  },
+  {
+    "id": "VATTEVILLE",
+    "name": "PK 317,400 : Vatteville-la-Rue",
+    "country": null,
+    "lat": 49.483333,
+    "lon": 0.666667
+  },
+  {
+    "id": "CAUDEBEC",
+    "name": "PK 310,500 : Caudebec-en-Caux",
+    "country": null,
+    "lat": 49.523667,
+    "lon": 0.716667
+  },
+  {
+    "id": "HEURTEAUVILLE",
+    "name": "PK 297,650 : Heurteauville",
+    "country": null,
+    "lat": 49.45,
+    "lon": 0.816667
+  },
+  {
+    "id": "LE_MESNIL_SOUS_JUMIEGES",
+    "name": "PK 285,980 : Le Mesnil-sous-Jumièges",
+    "country": null,
+    "lat": 49.427,
+    "lon": 0.859
+  },
+  {
+    "id": "DUCLAIR",
+    "name": "PK 278,000 : Duclair",
+    "country": null,
+    "lat": 49.483333,
+    "lon": 0.883333
+  },
+  {
+    "id": "VAL_DES_LEUX",
+    "name": "PK 265,550 : Val des Leux",
+    "country": null,
+    "lat": 49.4,
+    "lon": 0.916667
+  },
+  {
+    "id": "LA_BOUILLE",
+    "name": "PK 260,100 : La Bouille",
+    "country": null,
+    "lat": 49.35,
+    "lon": 0.933333
+  },
+  {
+    "id": "PETIT_COURONNE",
+    "name": "PK 252,150 : Petit-Couronne",
+    "country": null,
+    "lat": 49.383333,
+    "lon": 1
+  },
+  {
+    "id": "ROUEN",
+    "name": "PK 243,700 : Rouen",
+    "country": null,
+    "lat": 49.45,
+    "lon": 1.1
+  },
+  {
+    "id": "OISSEL",
+    "name": "PK 229,900 : Oissel",
+    "country": null,
+    "lat": 49.333333,
+    "lon": 1.1
+  },
+  {
+    "id": "ELBEUF",
+    "name": "PK 218,800 : Elbeuf",
+    "country": null,
+    "lat": 49.3,
+    "lon": 1
+  },
+  {
+    "id": "MONT-ST-MICHEL",
+    "name": "Le Mont-Saint-Michel",
+    "country": null,
+    "lat": 48.633333,
+    "lon": -1.516667
+  },
+  {
+    "id": "LE_LEGUE_PORT",
+    "name": "Le Légué (Port)",
+    "country": null,
+    "lat": 48.533333,
+    "lon": -2.733333
+  },
+  {
+    "id": "MORLAIX_ECLUSE",
+    "name": "Morlaix (Porte aval de l'écluse)",
+    "country": null,
+    "lat": 48.589333,
+    "lon": -3.838833
+  },
+  {
+    "id": "ILE_DE_BATZ",
+    "name": "Île de Batz",
+    "country": null,
+    "lat": 48.741667,
+    "lon": -4.013333
+  },
+  {
+    "id": "LANDERNEAU",
+    "name": "Landerneau",
+    "country": null,
+    "lat": 48.449333,
+    "lon": -4.252833
+  },
+  {
+    "id": "TERENEZ",
+    "name": "Pont de Térénez",
+    "country": null,
+    "lat": 48.28,
+    "lon": -4.268883
+  },
+  {
+    "id": "LES_TROIS_TOURTES",
+    "name": "Les trois Tourtes",
+    "country": null,
+    "lat": 47.946167,
+    "lon": -4.1125
+  },
+  {
+    "id": "CORNIGUEL",
+    "name": "Corniguel",
+    "country": null,
+    "lat": 47.966667,
+    "lon": -4.1
+  },
+  {
+    "id": "QUIMPER",
+    "name": "Quimper",
+    "country": null,
+    "lat": 48,
+    "lon": -4.1
+  },
+  {
+    "id": "QUIMPERLE",
+    "name": "Quimperlé",
+    "country": null,
+    "lat": 47.866667,
+    "lon": -3.55
+  },
+  {
+    "id": "HENNEBONT",
+    "name": "Hennebont",
+    "country": null,
+    "lat": 47.8,
+    "lon": -3.283333
+  },
+  {
+    "id": "MONTOIR",
+    "name": "Montoir de Bretagne",
+    "country": null,
+    "lat": 47.305556,
+    "lon": -2.108361
+  },
+  {
+    "id": "CORDEMAIS",
+    "name": "Cordemais",
+    "country": null,
+    "lat": 47.277222,
+    "lon": -1.889806
+  },
+  {
+    "id": "LE_PELLERIN",
+    "name": "Le Pellerin",
+    "country": null,
+    "lat": 47.205389,
+    "lon": -1.765139
+  },
+  {
+    "id": "NANTES",
+    "name": "Nantes (Chantenay)",
+    "country": null,
+    "lat": 47.193444,
+    "lon": -1.633667
+  },
+  {
+    "id": "PORT_DU_DOUHET_BOUEE_W",
+    "name": "Port du Douhet (Bouée W)",
+    "country": null,
+    "lat": 46.006167,
+    "lon": -1.296333
+  },
+  {
+    "id": "LE_VERGEROUX",
+    "name": "Le Vergeroux",
+    "country": null,
+    "lat": 45.966667,
+    "lon": -0.983333
+  },
+  {
+    "id": "ROCHEFORT",
+    "name": "Rochefort",
+    "country": null,
+    "lat": 45.95,
+    "lon": -0.966667
+  },
+  {
+    "id": "LE_CHAPUS",
+    "name": "Le Chapus",
+    "country": null,
+    "lat": 45.853667,
+    "lon": -1.178
+  },
+  {
+    "id": "LA_CAYENNE",
+    "name": "La Cayenne",
+    "country": null,
+    "lat": 45.789167,
+    "lon": -1.1255
+  },
+  {
+    "id": "LAMENA",
+    "name": "Lamena",
+    "country": null,
+    "lat": 45.335733,
+    "lon": -0.795217
+  },
+  {
+    "id": "PAUILLAC",
+    "name": "Pauillac",
+    "country": null,
+    "lat": 45.199667,
+    "lon": -0.744167
+  },
+  {
+    "id": "ILE_VERTE",
+    "name": "Île Verte",
+    "country": null,
+    "lat": 45.1,
+    "lon": -0.683333
+  },
+  {
+    "id": "LE_MARQUIS",
+    "name": "Le Marquis",
+    "country": null,
+    "lat": 45.00312,
+    "lon": -0.55967
+  },
+  {
+    "id": "LE_GRAND_PIQUEY",
+    "name": "Le Grand Piquey",
+    "country": null,
+    "lat": 44.7135,
+    "lon": -1.210833
+  },
+  {
+    "id": "PILAT-PLAGE",
+    "name": "Pilat Plage",
+    "country": null,
+    "lat": 44.603056,
+    "lon": -1.210556
+  },
+  {
+    "id": "PASAJES",
+    "name": "Pasajes",
+    "country": null,
+    "lat": 43.333333,
+    "lon": -1.933333
+  },
+  {
+    "id": "RIA_DE_ORIO",
+    "name": "Ría de Orio (Puente)",
+    "country": null,
+    "lat": 43.283333,
+    "lon": -2.133333
+  },
+  {
+    "id": "ZUMAYA",
+    "name": "Zumaya",
+    "country": null,
+    "lat": 43.3,
+    "lon": -2.25
+  },
+  {
+    "id": "BILBAO",
+    "name": "Bilbao (Portugalete)",
+    "country": null,
+    "lat": 43.366667,
+    "lon": -3.033333
+  }
+]
