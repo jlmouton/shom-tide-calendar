@@ -186,9 +186,13 @@ async def get_tides_ics(harbor_id: str, lang: str = "en"):
 
     # Generate iCalendar
     cal = Calendar()
-    cal.add('prodid', '-//SHOM 7-Day Tide Calendar//EN')
     cal.add('version', '2.0')
-    cal.add('X-WR-CALNAME', f'Tides {harbor_id}')
+    if lang == 'fr':
+        cal.add('prodid', '-//SHOM 7-Day Tide Calendar//FR')
+        cal.add('X-WR-CALNAME', f'Marées {harbor_id}')
+    else:
+        cal.add('prodid', '-//SHOM 7-Day Tide Calendar//EN')
+        cal.add('X-WR-CALNAME', f'Tides {harbor_id}')
     cal.add('X-PUBLISHED-TTL', 'PT12H')
     
     for event_data in tide_events:
