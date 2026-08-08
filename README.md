@@ -1,9 +1,9 @@
 # SHOM Tide Webcal Microservice
 
 ## What it Does
-This microservice acts as a bridge between the official SHOM (Service hydrographique et océanographique de la Marine) tide forecasts and standard calendar applications like Google Calendar. It fetches the live 7-day tide forecast for various harbors, extracts the data, and generates a dynamic `.ics` (iCalendar) feed. 
+This microservice acts as a bridge between the official SHOM (French service hydrographique et océanographique de la Marine) tide forecasts and standard calendar applications like Google Calendar. It fetches the live 7-day tide forecast for various harbors, extracts the data, and generates a dynamic `.ics` (iCalendar) feed. 
 
-It includes a beautiful, responsive frontend that allows users to easily search through all available global tide stations and add the live forecasts directly to their personal calendars with a single click.
+It includes a responsive frontend that allows users to easily search through all available global tide stations and add the live forecasts directly to their personal calendars with a single click.
 
 ## How it Works
 1. **Frontend Interface:** The root endpoint (`/`) serves a rich HTML/CSS interface built with modern web aesthetics (glassmorphism, smooth animations) so users can interact with the data easily.
@@ -61,3 +61,4 @@ We have included a streamlined shell script (`deploy.sh`) that automates the dep
    ```
 
 The script will compile the Docker container, push it to your Google Cloud environment, and deploy it as a fully managed, publicly accessible Cloud Run service optimized with high concurrency. Upon success, the terminal will print the public URL of your new live application.
+

@@ -142,14 +142,12 @@ async def get_tides_ics(harbor_id: str, lang: str = "en"):
             
         date_val = date_match.group(1)
         try:
-            # Plan says MM/DD/YYYY
-            base_date = datetime.strptime(date_val, "%m/%d/%Y")
-        except ValueError:
-            try:
-                # Fallback to DD/MM/YYYY just in case
+            if lang == "fr":
                 base_date = datetime.strptime(date_val, "%d/%m/%Y")
-            except ValueError:
-                continue
+            else:
+                base_date = datetime.strptime(date_val, "%m/%d/%Y")
+        except ValueError:
+            continue
 
         # Iterate rows
         tbody = table.find('tbody')
