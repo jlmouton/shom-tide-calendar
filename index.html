@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SHOM Tide Calendars</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
@@ -30,8 +31,38 @@
         }
 
         header {
+            position: relative;
             padding: 4rem 2rem 2rem;
             text-align: center;
+        }
+
+        .lang-toggle {
+            position: absolute;
+            top: 1rem;
+            right: 2rem;
+            display: flex;
+            gap: 0.5rem;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 5px;
+            border-radius: 20px;
+            border: 1px solid var(--card-border);
+        }
+        
+        .lang-toggle button {
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            cursor: pointer;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-family: 'Outfit', sans-serif;
+            font-weight: 600;
+            transition: all 0.2s;
+        }
+        
+        .lang-toggle button.active {
+            background: var(--primary);
+            color: #fff;
         }
 
         h1 {
@@ -262,8 +293,12 @@
 <body>
 
     <header>
-        <h1>SHOM Tide Calendars</h1>
-        <p class="subtitle">Sync live 7-day tide forecasts seamlessly to your Google Calendar.</p>
+        <div class="lang-toggle">
+            <button onclick="setLang('en')" id="btn-lang-en">EN</button>
+            <button onclick="setLang('fr')" id="btn-lang-fr">FR</button>
+        </div>
+        <h1 id="title-el">SHOM Tide Calendars</h1>
+        <p class="subtitle" id="title-sub-el">Sync live 7-day tide forecasts seamlessly to your Google Calendar.</p>
     </header>
 
     <div class="container">
@@ -289,7 +324,60 @@
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
     <script>
+        const i18n = {
+            en: {
+                title: "SHOM Tide Calendars",
+                subtitle: "Sync live 7-day tide forecasts seamlessly to your Google Calendar.",
+                gridBtn: "Grid View",
+                mapBtn: "Map View",
+                searchPlaceholder: "Search by harbor or country...",
+                loading: "Loading tide stations...",
+                addToGcal: "Add to Google Calendar",
+                addToCal: "Add to Calendar",
+                unknown: "Unknown",
+                error: "Failed to load harbors. Please try again later."
+            },
+            fr: {
+                title: "Calendriers des Marées SHOM",
+                subtitle: "Synchronisez facilement les prévisions de marées sur 7 jours avec votre Google Agenda.",
+                gridBtn: "Vue Grille",
+                mapBtn: "Vue Carte",
+                searchPlaceholder: "Rechercher par port ou pays...",
+                loading: "Chargement des stations...",
+                addToGcal: "Ajouter à Google Agenda",
+                addToCal: "Ajouter à l'Agenda",
+                unknown: "Inconnu",
+                error: "Échec du chargement des ports. Veuillez réessayer plus tard."
+            }
+        };
+
+        let currentLang = (navigator.language || navigator.userLanguage || 'en').startsWith('fr') ? 'fr' : 'en';
         let allHarbors = [];
+
+        function setLang(lang) {
+            currentLang = lang;
+            document.getElementById('btn-lang-en').classList.toggle('active', lang === 'en');
+            document.getElementById('btn-lang-fr').classList.toggle('active', lang === 'fr');
+            
+            document.getElementById('title-el').innerText = i18n[lang].title;
+            document.getElementById('title-sub-el').innerText = i18n[lang].subtitle;
+            document.getElementById('btn-grid').innerText = i18n[lang].gridBtn;
+            document.getElementById('btn-map').innerText = i18n[lang].mapBtn;
+            document.getElementById('search-input').placeholder = i18n[lang].searchPlaceholder;
+            
+            if (allHarbors.length === 0) {
+                document.getElementById('loader').innerHTML = `<div class="spinner"></div> ${i18n[lang].loading}`;
+            } else {
+                const searchTerm = document.getElementById('search-input').value.toLowerCase();
+                const filtered = allHarbors.filter(h => {
+                    const nameMatch = h.name ? h.name.toLowerCase().includes(searchTerm) : false;
+                    const countryMatch = h.country ? h.country.toLowerCase().includes(searchTerm) : false;
+                    return nameMatch || countryMatch;
+                });
+                renderHarbors(filtered);
+                if (map) populateMap(allHarbors);
+            }
+        }
 
         async function fetchHarbors() {
             try {
@@ -299,13 +387,13 @@
                 renderHarbors(allHarbors);
             } catch (error) {
                 console.error("Failed to fetch harbors", error);
-                document.getElementById('loader').innerHTML = "Failed to load harbors. Please try again later.";
+                document.getElementById('loader').innerHTML = i18n[currentLang].error;
             }
         }
 
         function getGoogleCalLink(webcalUrl) {
             // Google Calendar requires cid parameter to subscribe
-            return `https://calendar.google.com/calendar/render?cid=${encodeURIComponent(webcalUrl)}`;
+            return `https://calendar.google.com/calendar/render?cid=${encodeURIComponent(webcalUrl + '?lang=' + currentLang)}`;
         }
 
         function renderHarbors(harbors) {
@@ -320,7 +408,7 @@
                 
                 const gcalLink = getGoogleCalLink(harbor.webcal_url);
                 const mapPinHtml = harbor.lat && harbor.lon ? 
-                    `<span class="map-pin-btn" onclick="showOnMap(${harbor.lat}, ${harbor.lon}, '${harbor.id}')" title="View on Map">
+                    `<span class="map-pin-btn" onclick="showOnMap(${harbor.lat}, ${harbor.lon}, '${harbor.id}')" title="${i18n[currentLang].mapBtn}">
                         <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
                             <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
                         </svg>
@@ -329,7 +417,7 @@
                 card.innerHTML = `
                     <div class="card-header">
                         <h2 class="harbor-name">
-                            <span>${harbor.name || 'Unknown'}</span>
+                            <span>${harbor.name || i18n[currentLang].unknown}</span>
                             ${mapPinHtml}
                         </h2>
                         <span class="harbor-country">${harbor.country || ''}</span>
@@ -338,7 +426,7 @@
                         <svg viewBox="0 0 24 24">
                             <path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zM5 8V6h14v2H5zm7 5h5v5h-5z"/>
                         </svg>
-                        Add to Google Calendar
+                        ${i18n[currentLang].addToGcal}
                     </a>
                 `;
                 grid.appendChild(card);
@@ -372,13 +460,13 @@
                     const gcalLink = getGoogleCalLink(harbor.webcal_url);
                     const popupContent = `
                         <div style="font-family: 'Outfit', sans-serif; padding: 5px;">
-                            <h3 style="margin: 0 0 5px 0; color: #1e293b; font-size: 1.2rem;">${harbor.name || 'Unknown'}</h3>
+                            <h3 style="margin: 0 0 5px 0; color: #1e293b; font-size: 1.2rem;">${harbor.name || i18n[currentLang].unknown}</h3>
                             <p style="margin: 0 0 15px 0; color: #64748b; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; font-weight: 600;">${harbor.country || ''}</p>
                             <a href="${gcalLink}" target="_blank" style="display: flex; align-items: center; justify-content: center; gap: 8px; background: #3b82f6; color: white; padding: 10px 15px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.9rem; transition: background 0.2s;">
                                 <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: currentColor;">
                                     <path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zM5 8V6h14v2H5zm7 5h5v5h-5z"/>
                                 </svg>
-                                Add to Calendar
+                                ${i18n[currentLang].addToCal}
                             </a>
                         </div>
                     `;
@@ -435,6 +523,7 @@
         });
 
         // Initialize
+        setLang(currentLang);
         fetchHarbors();
     </script>
 </body>

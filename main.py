@@ -18,6 +18,14 @@ cache = TTLCache(maxsize=100, ttl=43200)
 async def serve_index():
     return FileResponse("index.html")
 
+@app.get("/favicon.svg", response_class=FileResponse)
+async def serve_favicon_svg():
+    return FileResponse("favicon.svg", media_type="image/svg+xml")
+
+@app.get("/favicon.ico", response_class=FileResponse)
+async def serve_favicon_ico():
+    return FileResponse("favicon.svg", media_type="image/svg+xml")
+
 @app.get("/tides")
 async def list_harbors(request: Request):
     # Check cache for harbors list
@@ -48,10 +56,14 @@ async def list_harbors(request: Request):
     return harbors
 
 @app.get("/tides/{harbor_id}.ics")
-async def get_tides_ics(harbor_id: str):
+async def get_tides_ics(harbor_id: str, lang: str = "en"):
+    if lang not in ["en", "fr"]:
+        lang = "en"
+        
     # Check internal cache
-    if harbor_id in cache:
-        ics_data = cache[harbor_id]
+    cache_key = f"{harbor_id}_{lang}"
+    if cache_key in cache:
+        ics_data = cache[cache_key]
         return Response(
             content=ics_data,
             media_type="text/calendar; charset=utf-8",
@@ -61,7 +73,7 @@ async def get_tides_ics(harbor_id: str):
         )
     
     # Fetch data
-    url = f"https://services.data.shom.fr/hdm/vignette/grande/{harbor_id}?locale=en"
+    url = f"https://services.data.shom.fr/hdm/vignette/grande/{harbor_id}?locale={lang}"
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36",
         "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
@@ -190,12 +202,23 @@ async def get_tides_ics(harbor_id: str):
         height = event_data['height']
         
         if tide_type.upper() in ['HW', 'PM']: # PM is Pleine Mer in French
-            summary = f"🔺 High Tide (Coeff: {coeff})"
+            if lang == 'fr':
+                summary = f"🔺 Pleine Mer (Coeff: {coeff})"
+            else:
+                summary = f"🔺 High Tide (Coeff: {coeff})"
         else:
-            summary = "🔻 Low Tide"
+            if lang == 'fr':
+                summary = "🔻 Basse Mer"
+            else:
+                summary = "🔻 Low Tide"
             
         event.add('summary', summary)
-        event.add('description', f"Height: {height}m")
+        
+        if lang == 'fr':
+            event.add('description', f"Hauteur: {height}m")
+        else:
+            event.add('description', f"Height: {height}m")
+            
         # Ensure a unique ID
         event.add('uid', f"{harbor_id}-{dt.strftime('%Y%m%dT%H%M%S')}@shom.webcal")
         
@@ -204,7 +227,7 @@ async def get_tides_ics(harbor_id: str):
     ics_string = cal.to_ical()
     
     # Save to cache
-    cache[harbor_id] = ics_string
+    cache[cache_key] = ics_string
     
     return Response(
         content=ics_string,
