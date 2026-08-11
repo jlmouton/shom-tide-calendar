@@ -1,4 +1,13 @@
 import re
+
+# Allowlist for harbor IDs: only uppercase/lowercase letters, digits, hyphens, underscores.
+# Longest real ID in harbors_geo.json is 25 chars; 50 gives comfortable headroom.
+HARBOR_ID_RE = re.compile(r'^[A-Za-z0-9_-]{1,50}$')
+
+def sanitize_ical_text(value: str, max_len: int = 200) -> str:
+    """Strip control characters (CR, LF, etc.) that could inject iCal properties."""
+    value = re.sub(r'[\x00-\x1F\x7F]', '', value)
+    return value[:max_len]
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 import xml.etree.ElementTree as ET
@@ -57,6 +66,10 @@ async def list_harbors(request: Request):
 
 @app.get("/tides/{harbor_id}.ics")
 async def get_tides_ics(harbor_id: str, lang: str = "en"):
+    # Validate harbor_id against strict allowlist to prevent SSRF and iCal injection
+    if not HARBOR_ID_RE.match(harbor_id):
+        raise HTTPException(status_code=400, detail="Invalid harbor ID")
+
     if lang not in ["en", "fr"]:
         lang = "en"
         
@@ -101,6 +114,10 @@ async def get_tides_ics(harbor_id: str, lang: str = "en"):
         raise HTTPException(status_code=502, detail="Failed to parse SHOM widget data")
         
     html_content = "".join(matches)
+
+    # Guard against unexpectedly large upstream responses
+    if len(html_content) > 200_000:
+        raise HTTPException(status_code=502, detail="Upstream response unexpectedly large")
     
     # Parse HTML
     soup = BeautifulSoup(html_content, 'html.parser')
@@ -159,10 +176,10 @@ async def get_tides_ics(harbor_id: str, lang: str = "en"):
             if len(tds) < 4:
                 continue
                 
-            tide_type = tds[0].get_text(strip=True)
+            tide_type = sanitize_ical_text(tds[0].get_text(strip=True))
             time_str = tds[1].get_text(strip=True)
-            height_str = tds[2].get_text(strip=True)
-            coeff_str = tds[3].get_text(strip=True)
+            height_str = sanitize_ical_text(tds[2].get_text(strip=True))
+            coeff_str = sanitize_ical_text(tds[3].get_text(strip=True))
             
             # Parse time
             try:
@@ -205,9 +222,9 @@ async def get_tides_ics(harbor_id: str, lang: str = "en"):
         
         if tide_type.upper() in ['HW', 'PM']: # PM is Pleine Mer in French
             if lang == 'fr':
-                summary = f"🔺 Pleine Mer (Coeff: {coeff})"
+                summary = f"🔹 Pleine Mer (Coeff: {coeff})"
             else:
-                summary = f"🔺 High Tide (Coeff: {coeff})"
+                summary = f"🔹 High Tide (Coeff: {coeff})"
         else:
             if lang == 'fr':
                 summary = "🔻 Basse Mer"
