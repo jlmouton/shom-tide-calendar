@@ -1,5 +1,7 @@
 # SHOM Tide Webcal Microservice
 
+**Live App:** [https://shom-tide-webcal.ljmsite.com/](https://shom-tide-webcal.ljmsite.com/)
+
 ## What it Does
 This microservice acts as a bridge between the official SHOM (French service hydrographique et océanographique de la Marine) tide forecasts and standard calendar applications like Google Calendar. It fetches the live 7-day tide forecast for various harbors, extracts the data, and generates a dynamic `.ics` (iCalendar) feed. 
 
