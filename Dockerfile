@@ -9,8 +9,8 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-# Copy application code
-COPY . .
+# Copy runtime application files
+COPY main.py index.html favicon.svg harbors_geo.json ./
 
 # Run the web service on container startup
 CMD uvicorn main:app --host 0.0.0.0 --port $PORT

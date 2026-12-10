@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin=""/>
+    <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.css" crossorigin=""/>
     <style>
         :root {
             --bg-color: #020617;
@@ -120,9 +120,23 @@
             width: 100%;
             border-radius: 20px;
             border: 1px solid var(--card-border);
+            overflow: hidden;
             z-index: 1;
             display: none;
             animation: fadeIn 0.5s ease-out;
+        }
+
+        .maplibregl-popup-content {
+            border-radius: 14px;
+            padding: 12px 14px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+            color: #1e293b;
+        }
+
+        .maplibregl-popup-close-button {
+            color: #64748b;
+            font-size: 18px;
+            padding: 4px 8px;
         }
 
 
@@ -322,7 +336,7 @@
         </div>
     </div>
 
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+    <script src="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.js" crossorigin=""></script>
     <script>
         const i18n = {
             en: {
@@ -353,6 +367,7 @@
 
         let currentLang = (navigator.language || navigator.userLanguage || 'en').startsWith('fr') ? 'fr' : 'en';
         let allHarbors = [];
+        let harborsById = {};
 
         function setLang(lang) {
             currentLang = lang;
@@ -375,7 +390,9 @@
                     return nameMatch || countryMatch;
                 });
                 renderHarbors(filtered);
-                if (map) populateMap(allHarbors);
+                if (activePopup && activePopup.isOpen() && activeHarbor) {
+                    activePopup.setHTML(buildPopupHtml(activeHarbor));
+                }
             }
         }
 
@@ -383,8 +400,10 @@
             try {
                 const response = await fetch('/tides');
                 allHarbors = await response.json();
+                harborsById = Object.fromEntries(allHarbors.map(h => [h.id, h]));
                 document.getElementById('loader').style.display = 'none';
                 renderHarbors(allHarbors);
+                if (map) populateMap(allHarbors);
             } catch (error) {
                 console.error("Failed to fetch harbors", error);
                 document.getElementById('loader').innerHTML = i18n[currentLang].error;
@@ -407,7 +426,7 @@
                 card.style.animationDelay = `${(index % 15) * 0.05}s`;
                 
                 const gcalLink = getGoogleCalLink(harbor.webcal_url);
-                const mapPinHtml = harbor.lat && harbor.lon ? 
+                const mapPinHtml = harbor.lat != null && harbor.lon != null ? 
                     `<span class="map-pin-btn" onclick="showOnMap(${harbor.lat}, ${harbor.lon}, '${harbor.id}')" title="${i18n[currentLang].mapBtn}">
                         <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
                             <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
@@ -434,57 +453,125 @@
         }
 
         let map;
-        let markersGroup;
-        let markers = {};
+        let mapLoaded = false;
+        let activePopup = null;
+        let activeHarbor = null;
+
+        function buildHarborsGeoJson(harbors) {
+            return {
+                type: 'FeatureCollection',
+                features: harbors
+                    .filter(h => h.lat != null && h.lon != null)
+                    .map(h => ({
+                        type: 'Feature',
+                        geometry: {
+                            type: 'Point',
+                            coordinates: [h.lon, h.lat]
+                        },
+                        properties: {
+                            id: h.id
+                        }
+                    }))
+            };
+        }
+
+        function buildPopupHtml(harbor) {
+            const gcalLink = getGoogleCalLink(harbor.webcal_url);
+            return `
+                <div style="font-family: 'Outfit', sans-serif; padding: 5px;">
+                    <h3 style="margin: 0 0 5px 0; color: #1e293b; font-size: 1.2rem;">${harbor.name || i18n[currentLang].unknown}</h3>
+                    <p style="margin: 0 0 15px 0; color: #64748b; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; font-weight: 600;">${harbor.country || ''}</p>
+                    <a href="${gcalLink}" target="_blank" style="display: flex; align-items: center; justify-content: center; gap: 8px; background: #3b82f6; color: white; padding: 10px 15px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.9rem; transition: background 0.2s;">
+                        <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: currentColor;">
+                            <path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zM5 8V6h14v2H5zm7 5h5v5h-5z"/>
+                        </svg>
+                        ${i18n[currentLang].addToCal}
+                    </a>
+                </div>
+            `;
+        }
+
+        function openHarborPopup(harbor) {
+            if (!map || !harbor || harbor.lat == null || harbor.lon == null) return;
+            if (activePopup) {
+                activePopup.remove();
+            }
+            activeHarbor = harbor;
+            activePopup = new maplibregl.Popup({ offset: 12 })
+                .setLngLat([harbor.lon, harbor.lat])
+                .setHTML(buildPopupHtml(harbor))
+                .addTo(map);
+        }
 
         function initMap() {
-            // Initialize map centered on France roughly
-            map = L.map('map').setView([46.2276, 2.2137], 5);
-            
-            L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
-                attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
-                subdomains: 'abcd',
-                maxZoom: 19
-            }).addTo(map);
+            // Initialize map centered on France roughly (MapLibre uses [lon, lat])
+            map = new maplibregl.Map({
+                container: 'map',
+                style: 'https://tiles.openfreemap.org/styles/liberty',
+                center: [2.2137, 46.2276],
+                zoom: 4.5
+            });
 
-            markersGroup = L.layerGroup().addTo(map);
+            map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-left');
+
+            map.on('load', () => {
+                mapLoaded = true;
+                map.addSource('harbors', {
+                    type: 'geojson',
+                    data: buildHarborsGeoJson(allHarbors)
+                });
+
+                map.addLayer({
+                    id: 'harbor-points',
+                    type: 'circle',
+                    source: 'harbors',
+                    paint: {
+                        'circle-radius': [
+                            'interpolate', ['linear'], ['zoom'],
+                            4, 5.5,
+                            8, 7,
+                            12, 9
+                        ],
+                        'circle-color': '#3b82f6',
+                        'circle-stroke-width': 2,
+                        'circle-stroke-color': '#ffffff'
+                    }
+                });
+
+                map.on('click', 'harbor-points', (e) => {
+                    const feature = e.features && e.features[0];
+                    if (!feature) return;
+                    const harbor = harborsById[feature.properties.id];
+                    if (harbor) {
+                        openHarborPopup(harbor);
+                    }
+                });
+
+                map.on('mouseenter', 'harbor-points', () => {
+                    map.getCanvas().style.cursor = 'pointer';
+                });
+
+                map.on('mouseleave', 'harbor-points', () => {
+                    map.getCanvas().style.cursor = '';
+                });
+            });
         }
 
         function populateMap(harbors) {
-            if (!markersGroup) return;
-            markersGroup.clearLayers();
-            markers = {};
-            
-            harbors.forEach(harbor => {
-                if (harbor.lat && harbor.lon) {
-                    const gcalLink = getGoogleCalLink(harbor.webcal_url);
-                    const popupContent = `
-                        <div style="font-family: 'Outfit', sans-serif; padding: 5px;">
-                            <h3 style="margin: 0 0 5px 0; color: #1e293b; font-size: 1.2rem;">${harbor.name || i18n[currentLang].unknown}</h3>
-                            <p style="margin: 0 0 15px 0; color: #64748b; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; font-weight: 600;">${harbor.country || ''}</p>
-                            <a href="${gcalLink}" target="_blank" style="display: flex; align-items: center; justify-content: center; gap: 8px; background: #3b82f6; color: white; padding: 10px 15px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.9rem; transition: background 0.2s;">
-                                <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: currentColor;">
-                                    <path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zM5 8V6h14v2H5zm7 5h5v5h-5z"/>
-                                </svg>
-                                ${i18n[currentLang].addToCal}
-                            </a>
-                        </div>
-                    `;
-                    const marker = L.marker([harbor.lat, harbor.lon]).bindPopup(popupContent);
-                    marker.addTo(markersGroup);
-                    markers[harbor.id] = marker;
-                }
-            });
+            if (!map || !mapLoaded) return;
+            const source = map.getSource('harbors');
+            if (source) {
+                source.setData(buildHarborsGeoJson(harbors));
+            }
         }
 
         function showOnMap(lat, lon, harborId) {
             document.getElementById('btn-map').click();
-            setTimeout(() => {
-                map.setView([lat, lon], 12, { animate: false });
-                if (markers[harborId]) {
-                    markers[harborId].openPopup();
-                }
-            }, 250);
+            map.resize();
+            map.jumpTo({ center: [lon, lat], zoom: 11 });
+            if (harborsById[harborId]) {
+                openHarborPopup(harborsById[harborId]);
+            }
         }
 
         document.getElementById('search-input').addEventListener('input', (e) => {
@@ -514,11 +601,10 @@
             
             if (!map) {
                 initMap();
-                populateMap(allHarbors);
             }
-            // Required to fix tile loading when map is initially hidden
+            // Required to resize WebGL canvas when map container is toggled visible
             setTimeout(() => {
-                map.invalidateSize();
+                map.resize();
             }, 100);
         });
 
